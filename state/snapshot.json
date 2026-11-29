@@ -1,7 +1,7 @@
 {
  "version": 2,
- "derniere_execution": "2026-11-29T00:05:19.816433+01:00",
- "source_export": "export-fiches-rncp-v4-1-2026-11-28.zip",
+ "derniere_execution": "2026-11-30T00:05:08.232044+01:00",
+ "source_export": "export-fiches-rncp-v4-1-2026-11-29.zip",
  "reference": {
   "nom": "Liens CPF par formacode et diplômes.xlsx",
   "date": "2026-09-09"
@@ -13177,6 +13177,21 @@
    "evolution": "",
    "detail": ""
   },
+  "RNCP42987": {
+   "intitule": "Délégué à la protection des données - DPO (DU)",
+   "type": "",
+   "niveau": "Niveau 7",
+   "actif": true,
+   "date_fin": "2029-11-26",
+   "successeurs": [],
+   "formacodes": [
+    "13235"
+   ],
+   "premiere_vue": "2026-11-29",
+   "dernier_changement": "2026-11-29",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP38106": {
    "intitule": "Délégué à la protection des données - DPO (DU)",
    "type": "",
@@ -13194,21 +13209,6 @@
    "dernier_changement": "2026-11-29",
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre ; Fiche active : Oui → Non ; Remplacée par :  → RNCP42987"
-  },
-  "RNCP42987": {
-   "intitule": "Délégué à la protection des données - DPO (DU)",
-   "type": "",
-   "niveau": "Niveau 7",
-   "actif": true,
-   "date_fin": "2029-11-26",
-   "successeurs": [],
-   "formacodes": [
-    "13235"
-   ],
-   "premiere_vue": "2026-11-29",
-   "dernier_changement": "2026-11-29",
-   "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP42471": {
    "intitule": "Développeur Blockchain",
@@ -22881,6 +22881,22 @@
    "evolution": "",
    "detail": ""
   },
+  "RNCP42999": {
+   "intitule": "Motion designer",
+   "type": "",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2029-11-26",
+   "successeurs": [],
+   "formacodes": [
+    "46003",
+    "46276"
+   ],
+   "premiere_vue": "2026-11-29",
+   "dernier_changement": "2026-11-29",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP38268": {
    "intitule": "Motion designer",
    "type": "",
@@ -22898,22 +22914,6 @@
    "dernier_changement": "2026-11-29",
    "evolution": "MODIFIÉ",
    "detail": "Fiche active : Oui → Non ; Remplacée par :  → RNCP42999"
-  },
-  "RNCP42999": {
-   "intitule": "Motion designer",
-   "type": "",
-   "niveau": "Niveau 6",
-   "actif": true,
-   "date_fin": "2029-11-26",
-   "successeurs": [],
-   "formacodes": [
-    "46003",
-    "46276"
-   ],
-   "premiere_vue": "2026-11-29",
-   "dernier_changement": "2026-11-29",
-   "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP41348": {
    "intitule": "Musicien Intervenant (DUMI)",
@@ -99525,6 +99525,17 @@
    "supprimes": 0,
    "message": "",
    "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-11-29_000519.md"
+  },
+  {
+   "date": "2026-11-30T00:05",
+   "statut": "sans_changement",
+   "export": "export-fiches-rncp-v4-1-2026-11-29.zip",
+   "diplomes": 4324,
+   "ajoutes": 0,
+   "modifies": 0,
+   "supprimes": 0,
+   "message": "",
+   "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-11-30_000508.md"
   }
  ]
 }
