@@ -1,7 +1,7 @@
 {
  "version": 2,
- "derniere_execution": "2026-11-30T00:05:08.232044+01:00",
- "source_export": "export-fiches-rncp-v4-1-2026-11-29.zip",
+ "derniere_execution": "2026-12-01T00:05:07.408370+01:00",
+ "source_export": "export-fiches-rncp-v4-1-2026-11-30.zip",
  "reference": {
   "nom": "Liens CPF par formacode et diplômes.xlsx",
   "date": "2026-09-09"
@@ -273,7 +273,7 @@
    "intitule": "Administrateur systèmes, réseaux et sécurité",
    "type": "",
    "niveau": "Niveau 6",
-   "actif": true,
+   "actif": false,
    "date_fin": "2026-11-28",
    "successeurs": [
     "RNCP42829"
@@ -285,9 +285,9 @@
     "31009"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-10-04",
+   "dernier_changement": "2026-12-01",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP42829"
+   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP42829 ; Fiche active : Oui → Non"
   },
   "RNCP42829": {
    "intitule": "Administrateur systèmes, réseaux et sécurité des infrastructures IT/OT",
@@ -5486,7 +5486,7 @@
    "intitule": "CQP Opérateur maintenance pneumatiques véhicules industriels, agricoles et génie civil",
    "type": "",
    "niveau": "Niveau 3",
-   "actif": true,
+   "actif": false,
    "date_fin": "2026-11-28",
    "successeurs": [
     "RNCP42847"
@@ -5495,9 +5495,9 @@
     "23608"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-10-08",
+   "dernier_changement": "2026-12-01",
    "evolution": "MODIFIÉ",
-   "detail": "Remplacée par :  → RNCP42847"
+   "detail": "Remplacée par :  → RNCP42847 ; Fiche active : Oui → Non"
   },
   "RNCP42847": {
    "intitule": "CQP Opérateur maintenance pneumatiques véhicules industriels, agricoles et génie civil",
@@ -8164,7 +8164,7 @@
    "intitule": "Chargé de projet en ingénierie numérique dans l'industrie",
    "type": "",
    "niveau": "Niveau 6",
-   "actif": true,
+   "actif": false,
    "date_fin": "2026-11-28",
    "successeurs": [],
    "formacodes": [
@@ -8174,9 +8174,9 @@
     "70401"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
+   "dernier_changement": "2026-12-01",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Fiche active : Oui → Non"
   },
   "RNCP41140": {
    "intitule": "Chargé de projet en transition énergétique",
@@ -9673,7 +9673,7 @@
    "intitule": "Coach professionnel",
    "type": "",
    "niveau": "Niveau 6",
-   "actif": true,
+   "actif": false,
    "date_fin": "2026-11-28",
    "successeurs": [
     "RNCP42983"
@@ -9682,9 +9682,9 @@
     "32150"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-11-29",
+   "dernier_changement": "2026-12-01",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP42983"
+   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP42983 ; Fiche active : Oui → Non"
   },
   "RNCP40569": {
    "intitule": "Coach professionnel",
@@ -98544,6 +98544,34 @@
    "type": "Formacodes modifié",
    "avant": "21519, 21529, 21576",
    "apres": "21528, 21576"
+  },
+  {
+   "date": "2026-12-01",
+   "code": "RNCP39847",
+   "type": "Fiche active modifié",
+   "avant": "Oui",
+   "apres": "Non"
+  },
+  {
+   "date": "2026-12-01",
+   "code": "RNCP39848",
+   "type": "Fiche active modifié",
+   "avant": "Oui",
+   "apres": "Non"
+  },
+  {
+   "date": "2026-12-01",
+   "code": "RNCP39851",
+   "type": "Fiche active modifié",
+   "avant": "Oui",
+   "apres": "Non"
+  },
+  {
+   "date": "2026-12-01",
+   "code": "RNCP39870",
+   "type": "Fiche active modifié",
+   "avant": "Oui",
+   "apres": "Non"
   }
  ],
  "journal": [
@@ -99536,6 +99564,17 @@
    "supprimes": 0,
    "message": "",
    "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-11-30_000508.md"
+  },
+  {
+   "date": "2026-12-01T00:05",
+   "statut": "changements",
+   "export": "export-fiches-rncp-v4-1-2026-11-30.zip",
+   "diplomes": 4324,
+   "ajoutes": 0,
+   "modifies": 4,
+   "supprimes": 0,
+   "message": "",
+   "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-01_000507.md"
   }
  ]
 }
