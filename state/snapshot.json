@@ -1,7 +1,7 @@
 {
  "version": 2,
- "derniere_execution": "2026-12-02T00:05:07.262587+01:00",
- "source_export": "export-fiches-rncp-v4-1-2026-12-01.zip",
+ "derniere_execution": "2026-12-03T00:05:07.961502+01:00",
+ "source_export": "export-fiches-rncp-v4-1-2026-12-02.zip",
  "reference": {
   "nom": "Liens CPF par formacode et diplômes.xlsx",
   "date": "2026-09-09"
@@ -18821,22 +18821,6 @@
    "evolution": "MODIFIÉ",
    "detail": "Fiche active : Oui → Non ; Remplacée par :  → RNCP42474"
   },
-  "RNCP38498": {
-   "intitule": "Manager de la communication",
-   "type": "",
-   "niveau": "Niveau 7",
-   "actif": true,
-   "date_fin": "2028-12-21",
-   "successeurs": [],
-   "formacodes": [
-    "46341",
-    "46311"
-   ],
-   "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
-  },
   "RNCP42474": {
    "intitule": "Manager de la communication",
    "type": "",
@@ -18853,6 +18837,22 @@
    "dernier_changement": "2026-09-09",
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
+  },
+  "RNCP38498": {
+   "intitule": "Manager de la communication",
+   "type": "",
+   "niveau": "Niveau 7",
+   "actif": true,
+   "date_fin": "2028-12-21",
+   "successeurs": [],
+   "formacodes": [
+    "46341",
+    "46311"
+   ],
+   "premiere_vue": "2026-09-09",
+   "dernier_changement": "",
+   "evolution": "",
+   "detail": ""
   },
   "RNCP37775": {
    "intitule": "Manager de la communication de marque",
@@ -20497,6 +20497,21 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre ; Fiche active : Oui → Non"
   },
+  "RNCP42997": {
+   "intitule": "Manager des ressources humaines",
+   "type": "",
+   "niveau": "Niveau 7",
+   "actif": true,
+   "date_fin": "2029-11-26",
+   "successeurs": [],
+   "formacodes": [
+    "33054"
+   ],
+   "premiere_vue": "2026-12-02",
+   "dernier_changement": "2026-12-02",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP43002": {
    "intitule": "Manager des ressources humaines",
    "type": "",
@@ -20506,13 +20521,12 @@
    "successeurs": [],
    "formacodes": [
     "33054",
-    "33036",
     "32154"
    ],
    "premiere_vue": "2026-12-02",
-   "dernier_changement": "2026-12-02",
+   "dernier_changement": "2026-12-03",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 33054, 33036, 32154 → 33054, 32154"
   },
   "RNCP38833": {
    "intitule": "Manager des ressources humaines",
@@ -20581,21 +20595,6 @@
    "dernier_changement": "",
    "evolution": "",
    "detail": ""
-  },
-  "RNCP42997": {
-   "intitule": "Manager des ressources humaines",
-   "type": "",
-   "niveau": "Niveau 7",
-   "actif": true,
-   "date_fin": "2029-11-26",
-   "successeurs": [],
-   "formacodes": [
-    "33054"
-   ],
-   "premiere_vue": "2026-12-02",
-   "dernier_changement": "2026-12-02",
-   "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP42047": {
    "intitule": "Manager des ressources humaines (MS)",
@@ -24575,13 +24574,12 @@
    "successeurs": [],
    "formacodes": [
     "32688",
-    "33052",
-    "33054"
+    "33052"
    ],
    "premiere_vue": "2026-11-29",
-   "dernier_changement": "2026-11-29",
+   "dernier_changement": "2026-12-03",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 32688, 33052, 33054 → 32688, 33052"
   },
   "RNCP39778": {
    "intitule": "Reporter photographe",
@@ -25850,13 +25848,12 @@
     "34582",
     "34593",
     "34076",
-    "34085",
-    "34573"
+    "34085"
    ],
    "premiere_vue": "2026-12-02",
-   "dernier_changement": "2026-12-02",
+   "dernier_changement": "2026-12-03",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 34582, 34593, 34076, 34085, 34573 → 34582, 34593, 34076, 34085"
   },
   "RNCP42841": {
    "intitule": "Responsable du développement commercial",
@@ -27083,14 +27080,12 @@
    "formacodes": [
     "46264",
     "46274",
-    "46281",
-    "46267",
     "46244"
    ],
    "premiere_vue": "2026-12-02",
-   "dernier_changement": "2026-12-02",
+   "dernier_changement": "2026-12-03",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 46264, 46274, 46281, 46267, 46244 → 46264, 46274, 46244"
   },
   "RNCP41335": {
    "intitule": "Réalisateur de projets audiovisuels",
@@ -36996,13 +36991,34 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
+  "RNCP43015": {
+   "intitule": "Carrières juridiques : Entreprise et association",
+   "type": "BUT",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2032-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "13274",
+    "13262",
+    "13222",
+    "13237",
+    "13354"
+   ],
+   "premiere_vue": "2026-12-03",
+   "dernier_changement": "2026-12-03",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP41549": {
    "intitule": "Carrières juridiques : Entreprise et association",
    "type": "BUT",
    "niveau": "Niveau 6",
    "actif": true,
    "date_fin": "2027-08-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43015"
+   ],
    "formacodes": [
     "13262",
     "13222",
@@ -37010,9 +37026,9 @@
     "13354"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
+   "dernier_changement": "2026-12-03",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43015"
   },
   "RNCP41550": {
    "intitule": "Carrières juridiques : Patrimoine et finance",
@@ -39443,6 +39459,21 @@
    "evolution": "MODIFIÉ",
    "detail": "Fiche active : Oui → Non ; Remplacée par :  → RNCP41941"
   },
+  "RNCP43013": {
+   "intitule": "Gravure - option A \"ornementation et impression\", option B \"modelé et poinçon\"",
+   "type": "CAP",
+   "niveau": "Niveau 3",
+   "actif": true,
+   "date_fin": "2032-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "45079"
+   ],
+   "premiere_vue": "2026-12-03",
+   "dernier_changement": "2026-12-03",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP37896": {
    "intitule": "Horlogerie",
    "type": "CAP",
@@ -40021,14 +40052,16 @@
    "niveau": "Niveau 3",
    "actif": true,
    "date_fin": "2028-08-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43013"
+   ],
    "formacodes": [
     "45079"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-03",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43013"
   },
   "RNCP37244": {
    "intitule": "Métiers de la mode chapelier modiste",
@@ -40281,14 +40314,16 @@
    "niveau": "Niveau 3",
    "actif": true,
    "date_fin": "2027-08-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43014"
+   ],
    "formacodes": [
     "45507"
    ],
    "premiere_vue": "2026-09-17",
-   "dernier_changement": "2026-09-17",
+   "dernier_changement": "2026-12-03",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43014"
   },
   "RNCP39491": {
    "intitule": "Outillages en outils à découper et à emboutir",
@@ -40830,6 +40865,21 @@
    "dernier_changement": "",
    "evolution": "",
    "detail": ""
+  },
+  "RNCP43014": {
+   "intitule": "orfèvre option A « Tourneur-repousseur », option B « Polisseur-aviveur », option C « Planeur », option D « Ciseleur »",
+   "type": "CAP",
+   "niveau": "Niveau 3",
+   "actif": true,
+   "date_fin": "2032-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "45507"
+   ],
+   "premiere_vue": "2026-12-03",
+   "dernier_changement": "2026-12-03",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP38571": {
    "intitule": "transport fluvial",
@@ -43626,15 +43676,17 @@
    "niveau": "Niveau 5",
    "actif": true,
    "date_fin": "2028-09-01",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43016"
+   ],
    "formacodes": [
     "15436",
     "15404"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
+   "dernier_changement": "2026-12-03",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43016"
   },
   "RNCP38840": {
    "intitule": "Diplôme d’État de la jeunesse, de l’éducation populaire et du sport spécialité « perfectionnement sportif » mention \"canyonisme\"",
@@ -44118,6 +44170,22 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
+  "RNCP43016": {
+   "intitule": "spécialité « entraînement et perfectionnement sportif » mention « aïkido, aïkibudo et disciplines associées »",
+   "type": "DEJEPS",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2031-10-30",
+   "successeurs": [],
+   "formacodes": [
+    "15436",
+    "15404"
+   ],
+   "premiere_vue": "2026-12-03",
+   "dernier_changement": "2026-12-03",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP42400": {
    "intitule": "spécialité « entraînement et perfectionnement sportif » mention « canoë-kayak et disciplines associées en eau calme »",
    "type": "DEJEPS",
@@ -44236,15 +44304,17 @@
    "niveau": "Niveau 6",
    "actif": true,
    "date_fin": "2027-03-01",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43018"
+   ],
    "formacodes": [
     "15436",
     "15460"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
+   "dernier_changement": "2026-12-03",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43018"
   },
   "RNCP35904": {
    "intitule": "Diplôme d'Etat supérieur de la jeunesse, de l'éducation populaire et du sport spécialité \"performance sportive\" mention \"football\"",
@@ -44365,15 +44435,17 @@
    "niveau": "Niveau 6",
    "actif": false,
    "date_fin": "2026-10-01",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43019"
+   ],
    "formacodes": [
     "15436",
     "15424"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-10-04",
+   "dernier_changement": "2026-12-03",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre ; Fiche active : Oui → Non"
+   "detail": "Nouvelle fiche dans le périmètre ; Fiche active : Oui → Non ; Remplacée par :  → RNCP43019"
   },
   "RNCP38839": {
    "intitule": "Diplôme d’Etat supérieur de la jeunesse, de l’éducation populaire et du sport spécialité « performance sportive » mention \"vol libre\"",
@@ -44429,15 +44501,17 @@
    "niveau": "Niveau 6",
    "actif": true,
    "date_fin": "2026-12-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43017"
+   ],
    "formacodes": [
     "15436",
     "15413"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
+   "dernier_changement": "2026-12-03",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43017"
   },
   "RNCP37365": {
    "intitule": "Diplôme d’Etat supérieur de la jeunesse, de l’éducation populaire et du sport spécialité « performance sportive » mention « spéléologie »",
@@ -44885,6 +44959,54 @@
    ],
    "premiere_vue": "2026-09-13",
    "dernier_changement": "2026-09-13",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
+  "RNCP43018": {
+   "intitule": "spécialité « direction de la performance sportive » mention « ski nautique, wakeboard et disciplines associées »",
+   "type": "DESJEPS",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2031-10-09",
+   "successeurs": [],
+   "formacodes": [
+    "15436",
+    "15460"
+   ],
+   "premiere_vue": "2026-12-03",
+   "dernier_changement": "2026-12-03",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
+  "RNCP43017": {
+   "intitule": "spécialité « direction de la performance sportive » mention « sports de contact »",
+   "type": "DESJEPS",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2031-10-11",
+   "successeurs": [],
+   "formacodes": [
+    "15436",
+    "15424"
+   ],
+   "premiere_vue": "2026-12-03",
+   "dernier_changement": "2026-12-03",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
+  "RNCP43019": {
+   "intitule": "spécialité « direction de la performance sportive » mention « taekwondo et disciplines associées »",
+   "type": "DESJEPS",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2031-11-19",
+   "successeurs": [],
+   "formacodes": [
+    "15424",
+    "15436"
+   ],
+   "premiere_vue": "2026-12-03",
+   "dernier_changement": "2026-12-03",
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
@@ -49687,6 +49809,24 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
+  "RNCP43012": {
+   "intitule": "Science et ingénierie, spécialité ingénierie généraliste",
+   "type": "Grade_Licence",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2027-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "24451",
+    "23546",
+    "22024",
+    "23542"
+   ],
+   "premiere_vue": "2026-12-03",
+   "dernier_changement": "2026-12-03",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP39544": {
    "intitule": "Sciences et Ingénierie - Biotechnologie",
    "type": "Grade_Licence",
@@ -51475,6 +51615,25 @@
    ],
    "premiere_vue": "2026-09-09",
    "dernier_changement": "2026-09-09",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
+  "RNCP43010": {
+   "intitule": "Droit français – droits étrangers",
+   "type": "LICENCE",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2031-10-09",
+   "successeurs": [],
+   "formacodes": [
+    "13231",
+    "13277",
+    "13274",
+    "13237",
+    "13267"
+   ],
+   "premiere_vue": "2026-12-03",
+   "dernier_changement": "2026-12-03",
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
@@ -56568,9 +56727,11 @@
    "intitule": "Maintenance aéronautique (fiche nationale)",
    "type": "MASTER",
    "niveau": "Niveau 7",
-   "actif": true,
+   "actif": false,
    "date_fin": "2026-11-30",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43011"
+   ],
    "formacodes": [
     "23594",
     "31625",
@@ -56578,7 +56739,26 @@
     "24346"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
+   "dernier_changement": "2026-12-03",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre ; Fiche active : Oui → Non ; Remplacée par :  → RNCP43011"
+  },
+  "RNCP43011": {
+   "intitule": "Maintenance aéronautique (fiche nationale)",
+   "type": "MASTER",
+   "niveau": "Niveau 7",
+   "actif": true,
+   "date_fin": "2031-11-30",
+   "successeurs": [],
+   "formacodes": [
+    "23594",
+    "23613",
+    "24346",
+    "31624",
+    "31625"
+   ],
+   "premiere_vue": "2026-12-03",
+   "dernier_changement": "2026-12-03",
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
@@ -57446,7 +57626,7 @@
    "intitule": "Science de la durabilité (fiche nationale)",
    "type": "MASTER",
    "niveau": "Niveau 7",
-   "actif": true,
+   "actif": false,
    "date_fin": "2026-11-30",
    "successeurs": [],
    "formacodes": [
@@ -57457,9 +57637,9 @@
     "14254"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
+   "dernier_changement": "2026-12-03",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Fiche active : Oui → Non"
   },
   "RNCP38739": {
    "intitule": "Science des données (fiche nationale)",
@@ -57732,7 +57912,7 @@
    "intitule": "Sciences et numérique pour la santé (fiche nationale)",
    "type": "MASTER",
    "niveau": "Niveau 7",
-   "actif": true,
+   "actif": false,
    "date_fin": "2026-11-30",
    "successeurs": [
     "RNCP42927"
@@ -57744,9 +57924,9 @@
     "24101"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-11-01",
+   "dernier_changement": "2026-12-03",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP42927"
+   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP42927 ; Fiche active : Oui → Non"
   },
   "RNCP39195": {
    "intitule": "Sciences et technologie de l'agriculture, de l'alimentation et de l'environnement (fiche nationale)",
@@ -58146,7 +58326,7 @@
    "intitule": "Administrateur système DevOps",
    "type": "TP",
    "niveau": "Niveau 6",
-   "actif": true,
+   "actif": false,
    "date_fin": "2026-11-30",
    "successeurs": [
     "RNCP42532"
@@ -58158,9 +58338,9 @@
     "30812"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
+   "dernier_changement": "2026-12-03",
    "evolution": "MODIFIÉ",
-   "detail": "Remplacée par :  → RNCP42532"
+   "detail": "Remplacée par :  → RNCP42532 ; Fiche active : Oui → Non"
   },
   "RNCP42532": {
    "intitule": "Administrateur système DevOps",
@@ -99303,6 +99483,188 @@
    "type": "Formacodes modifié",
    "avant": "13235",
    "apres": "13238, 31006"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP43010",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Droit français – droits étrangers"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP43011",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Maintenance aéronautique (fiche nationale)"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP43012",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Science et ingénierie, spécialité ingénierie généraliste"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP43013",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Gravure - option A \"ornementation et impression\", option B \"modelé et poinçon\""
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP43014",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "orfèvre option A « Tourneur-repousseur », option B « Polisseur-aviveur », option C « Planeur », option D « Ciseleur »"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP43015",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Carrières juridiques : Entreprise et association"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP43016",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "spécialité « entraînement et perfectionnement sportif » mention « aïkido, aïkibudo et disciplines associées »"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP43017",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "spécialité « direction de la performance sportive » mention « sports de contact »"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP43018",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "spécialité « direction de la performance sportive » mention « ski nautique, wakeboard et disciplines associées »"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP43019",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "spécialité « direction de la performance sportive » mention « taekwondo et disciplines associées »"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP35905",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43019"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP36040",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43017"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP36050",
+   "type": "Fiche active modifié",
+   "avant": "Oui",
+   "apres": "Non"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP36051",
+   "type": "Fiche active modifié",
+   "avant": "Oui",
+   "apres": "Non"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP36051",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43011"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP36057",
+   "type": "Fiche active modifié",
+   "avant": "Oui",
+   "apres": "Non"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP36061",
+   "type": "Fiche active modifié",
+   "avant": "Oui",
+   "apres": "Non"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP36832",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43018"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP37575",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43016"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP39808",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43013"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP41549",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43015"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP42131",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43014"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP42989",
+   "type": "Formacodes modifié",
+   "avant": "34582, 34593, 34076, 34085, 34573",
+   "apres": "34582, 34593, 34076, 34085"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP42993",
+   "type": "Formacodes modifié",
+   "avant": "46264, 46274, 46281, 46267, 46244",
+   "apres": "46264, 46274, 46244"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP43000",
+   "type": "Formacodes modifié",
+   "avant": "32688, 33052, 33054",
+   "apres": "32688, 33052"
+  },
+  {
+   "date": "2026-12-03",
+   "code": "RNCP43002",
+   "type": "Formacodes modifié",
+   "avant": "33054, 33036, 32154",
+   "apres": "33054, 32154"
   }
  ],
  "journal": [
@@ -100317,6 +100679,17 @@
    "supprimes": 0,
    "message": "",
    "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-02_000507.md"
+  },
+  {
+   "date": "2026-12-03T00:05",
+   "statut": "changements",
+   "export": "export-fiches-rncp-v4-1-2026-12-02.zip",
+   "diplomes": 4354,
+   "ajoutes": 10,
+   "modifies": 15,
+   "supprimes": 0,
+   "message": "",
+   "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-03_000507.md"
   }
  ]
 }
