@@ -1,7 +1,7 @@
 {
  "version": 2,
- "derniere_execution": "2026-12-07T00:05:07.781771+01:00",
- "source_export": "export-fiches-rncp-v4-1-2026-12-06.zip",
+ "derniere_execution": "2026-12-08T00:05:08.886449+01:00",
+ "source_export": "export-fiches-rncp-v4-1-2026-12-07.zip",
  "reference": {
   "nom": "Liens CPF par formacode et diplômes.xlsx",
   "date": "2026-09-09"
@@ -1731,21 +1731,6 @@
    "evolution": "",
    "detail": ""
   },
-  "RNCP41722": {
-   "intitule": "Assistant de direction",
-   "type": "",
-   "niveau": "Niveau 5",
-   "actif": true,
-   "date_fin": "2030-11-27",
-   "successeurs": [],
-   "formacodes": [
-    "35047"
-   ],
-   "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
-  },
   "RNCP37345": {
    "intitule": "Assistant de direction",
    "type": "",
@@ -1762,6 +1747,21 @@
    "dernier_changement": "2026-09-09",
    "evolution": "MODIFIÉ",
    "detail": "Fiche active : Oui → Non ; Remplacée par :  → RNCP41722"
+  },
+  "RNCP41722": {
+   "intitule": "Assistant de direction",
+   "type": "",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2030-11-27",
+   "successeurs": [],
+   "formacodes": [
+    "35047"
+   ],
+   "premiere_vue": "2026-09-09",
+   "dernier_changement": "",
+   "evolution": "",
+   "detail": ""
   },
   "RNCP36523": {
    "intitule": "Assistant de gestion",
@@ -102769,6 +102769,17 @@
    "supprimes": 0,
    "message": "",
    "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-07_000507.md"
+  },
+  {
+   "date": "2026-12-08T00:05",
+   "statut": "sans_changement",
+   "export": "export-fiches-rncp-v4-1-2026-12-07.zip",
+   "diplomes": 4412,
+   "ajoutes": 0,
+   "modifies": 0,
+   "supprimes": 0,
+   "message": "",
+   "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-08_000508.md"
   }
  ]
 }
