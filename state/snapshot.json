@@ -1,7 +1,7 @@
 {
  "version": 2,
- "derniere_execution": "2026-12-08T00:05:08.886449+01:00",
- "source_export": "export-fiches-rncp-v4-1-2026-12-07.zip",
+ "derniere_execution": "2026-12-09T00:05:07.279539+01:00",
+ "source_export": "export-fiches-rncp-v4-1-2026-12-08.zip",
  "reference": {
   "nom": "Liens CPF par formacode et diplômes.xlsx",
   "date": "2026-09-09"
@@ -33683,13 +33683,13 @@
    "date_fin": "2029-12-31",
    "successeurs": [],
    "formacodes": [
-    "22881",
-    "23601"
+    "23601",
+    "22881"
    ],
    "premiere_vue": "2026-12-04",
-   "dernier_changement": "2026-12-04",
+   "dernier_changement": "2026-12-09",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 22881, 23601 → 23601, 22881"
   },
   "RNCP38410": {
    "intitule": "Charpentier de marine",
@@ -37786,16 +37786,15 @@
    "date_fin": "2032-08-31",
    "successeurs": [],
    "formacodes": [
-    "22254",
     "22211",
     "22378",
     "22454",
-    "22485"
+    "22024"
    ],
    "premiere_vue": "2026-12-04",
-   "dernier_changement": "2026-12-04",
+   "dernier_changement": "2026-12-09",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 22254, 22211, 22378, 22454, 22485 → 22211, 22378, 22454, 22024"
   },
   "RNCP41573": {
    "intitule": "Génie civil - Construction durable : Réhabilitation et amélioration des performances environnementales des bâtiments",
@@ -37995,15 +37994,13 @@
    "successeurs": [],
    "formacodes": [
     "15004",
-    "46311",
     "46301",
-    "46341",
     "46347"
    ],
    "premiere_vue": "2026-12-04",
-   "dernier_changement": "2026-12-04",
+   "dernier_changement": "2026-12-09",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 15004, 46311, 46301, 46341, 46347 → 15004, 46301, 46347"
   },
   "RNCP43044": {
    "intitule": "Information - communication : Information numérique dans les organisations",
@@ -38538,13 +38535,12 @@
     "46217",
     "46081",
     "46329",
-    "46370",
     "46264"
    ],
    "premiere_vue": "2026-12-05",
-   "dernier_changement": "2026-12-05",
+   "dernier_changement": "2026-12-09",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 46217, 46081, 46329, 46370, 46264 → 46217, 46081, 46329, 46264"
   },
   "RNCP41545": {
    "intitule": "Métiers du multimédia et de l’Internet : Création numérique",
@@ -38594,16 +38590,16 @@
    "date_fin": "2032-08-31",
    "successeurs": [],
    "formacodes": [
+    "31760",
     "31676",
     "31652",
-    "31752",
     "34529",
     "31845"
    ],
    "premiere_vue": "2026-12-04",
-   "dernier_changement": "2026-12-04",
+   "dernier_changement": "2026-12-09",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 31676, 31652, 31752, 34529, 31845 → 31760, 31676, 31652, 34529, 31845"
   },
   "RNCP41591": {
    "intitule": "Packaging emballage et conditionnement : Ecoconception et industrialisation",
@@ -38658,13 +38654,13 @@
     "31654",
     "31407",
     "32025",
-    "32016",
-    "32110"
+    "32110",
+    "32079"
    ],
    "premiere_vue": "2026-12-05",
-   "dernier_changement": "2026-12-05",
+   "dernier_changement": "2026-12-09",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 31654, 31407, 32025, 32016, 32110 → 31654, 31407, 32025, 32110, 32079"
   },
   "RNCP41607": {
    "intitule": "Qualité, logistique industrielle et organisation : Management de la production",
@@ -39017,13 +39013,12 @@
     "22854",
     "23054",
     "12536",
-    "12576",
     "12582"
    ],
    "premiere_vue": "2026-12-05",
-   "dernier_changement": "2026-12-05",
+   "dernier_changement": "2026-12-09",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 22854, 23054, 12536, 12576, 12582 → 22854, 23054, 12536, 12582"
   },
   "RNCP41621": {
    "intitule": "Techniques de commercialisation : Business développement et management de la relation client",
@@ -39073,12 +39068,15 @@
    "date_fin": "2032-08-31",
    "successeurs": [],
    "formacodes": [
-    "34554"
+    "34554",
+    "34076",
+    "34037",
+    "34052"
    ],
    "premiere_vue": "2026-12-04",
-   "dernier_changement": "2026-12-04",
+   "dernier_changement": "2026-12-09",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 34554 → 34554, 34076, 34037, 34052"
   },
   "RNCP43039": {
    "intitule": "Techniques de commercialisation : Expérience client et stratégie de distribution",
@@ -39089,15 +39087,13 @@
    "successeurs": [],
    "formacodes": [
     "34052",
-    "34554",
-    "34566",
     "34588",
     "34597"
    ],
    "premiere_vue": "2026-12-04",
-   "dernier_changement": "2026-12-04",
+   "dernier_changement": "2026-12-09",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 34052, 34554, 34566, 34588, 34597 → 34052, 34588, 34597"
   },
   "RNCP43038": {
    "intitule": "Techniques de commercialisation : International business, vente et achat",
@@ -39107,12 +39103,15 @@
    "date_fin": "2032-08-31",
    "successeurs": [],
    "formacodes": [
-    "34254"
+    "34254",
+    "34554",
+    "34024",
+    "34052"
    ],
    "premiere_vue": "2026-12-04",
-   "dernier_changement": "2026-12-04",
+   "dernier_changement": "2026-12-09",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 34254 → 34254, 34554, 34024, 34052"
   },
   "RNCP43029": {
    "intitule": "Techniques de commercialisation : Marketing digital et entrepreneuriat",
@@ -43861,22 +43860,6 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
-  "RNCP41748": {
-   "intitule": "Assistant de service social",
-   "type": "DE",
-   "niveau": "Niveau 6",
-   "actif": true,
-   "date_fin": "2031-08-31",
-   "successeurs": [],
-   "formacodes": [
-    "44083",
-    "44056"
-   ],
-   "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
-   "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
-  },
   "RNCP37675": {
    "intitule": "Assistant de service social",
    "type": "DE",
@@ -43894,6 +43877,22 @@
    "dernier_changement": "2026-09-09",
    "evolution": "MODIFIÉ",
    "detail": "Fiche active : Oui → Non ; Remplacée par :  → RNCP41748"
+  },
+  "RNCP41748": {
+   "intitule": "Assistant de service social",
+   "type": "DE",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2031-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "44083",
+    "44056"
+   ],
+   "premiere_vue": "2026-09-09",
+   "dernier_changement": "2026-09-09",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP41758": {
    "intitule": "Assistant familial",
@@ -59499,14 +59498,13 @@
    "formacodes": [
     "23083",
     "22387",
-    "23084",
     "23016",
     "23004"
    ],
    "premiere_vue": "2026-12-04",
-   "dernier_changement": "2026-12-04",
+   "dernier_changement": "2026-12-09",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 23083, 22387, 23084, 23016, 23004 → 23083, 22387, 23016, 23004"
   },
   "RNCP35937": {
    "intitule": "Agent de fabrication et montage en chaudronnerie",
@@ -62202,15 +62200,12 @@
    "date_fin": "2031-06-28",
    "successeurs": [],
    "formacodes": [
-    "22425",
-    "22422",
-    "23094",
-    "23084"
+    "22422"
    ],
    "premiere_vue": "2026-12-04",
-   "dernier_changement": "2026-12-04",
+   "dernier_changement": "2026-12-09",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 22425, 22422, 23094, 23084 → 22422"
   },
   "RNCP35723": {
    "intitule": "Monteur en calorifuge industriel",
@@ -101700,6 +101695,90 @@
    "type": "Formacodes modifié",
    "avant": "24252, 24273, 31054, 32135, 31094",
    "apres": "24252, 32135, 31094"
+  },
+  {
+   "date": "2026-12-09",
+   "code": "RNCP43022",
+   "type": "Formacodes modifié",
+   "avant": "23083, 22387, 23084, 23016, 23004",
+   "apres": "23083, 22387, 23016, 23004"
+  },
+  {
+   "date": "2026-12-09",
+   "code": "RNCP43023",
+   "type": "Formacodes modifié",
+   "avant": "22425, 22422, 23094, 23084",
+   "apres": "22422"
+  },
+  {
+   "date": "2026-12-09",
+   "code": "RNCP43025",
+   "type": "Formacodes modifié",
+   "avant": "22881, 23601",
+   "apres": "23601, 22881"
+  },
+  {
+   "date": "2026-12-09",
+   "code": "RNCP43037",
+   "type": "Formacodes modifié",
+   "avant": "15004, 46311, 46301, 46341, 46347",
+   "apres": "15004, 46301, 46347"
+  },
+  {
+   "date": "2026-12-09",
+   "code": "RNCP43038",
+   "type": "Formacodes modifié",
+   "avant": "34254",
+   "apres": "34254, 34554, 34024, 34052"
+  },
+  {
+   "date": "2026-12-09",
+   "code": "RNCP43039",
+   "type": "Formacodes modifié",
+   "avant": "34052, 34554, 34566, 34588, 34597",
+   "apres": "34052, 34588, 34597"
+  },
+  {
+   "date": "2026-12-09",
+   "code": "RNCP43040",
+   "type": "Formacodes modifié",
+   "avant": "34554",
+   "apres": "34554, 34076, 34037, 34052"
+  },
+  {
+   "date": "2026-12-09",
+   "code": "RNCP43041",
+   "type": "Formacodes modifié",
+   "avant": "31676, 31652, 31752, 34529, 31845",
+   "apres": "31760, 31676, 31652, 34529, 31845"
+  },
+  {
+   "date": "2026-12-09",
+   "code": "RNCP43043",
+   "type": "Formacodes modifié",
+   "avant": "22254, 22211, 22378, 22454, 22485",
+   "apres": "22211, 22378, 22454, 22024"
+  },
+  {
+   "date": "2026-12-09",
+   "code": "RNCP43046",
+   "type": "Formacodes modifié",
+   "avant": "46217, 46081, 46329, 46370, 46264",
+   "apres": "46217, 46081, 46329, 46264"
+  },
+  {
+   "date": "2026-12-09",
+   "code": "RNCP43048",
+   "type": "Formacodes modifié",
+   "avant": "22854, 23054, 12536, 12576, 12582",
+   "apres": "22854, 23054, 12536, 12582"
+  },
+  {
+   "date": "2026-12-09",
+   "code": "RNCP43051",
+   "type": "Formacodes modifié",
+   "avant": "31654, 31407, 32025, 32016, 32110",
+   "apres": "31654, 31407, 32025, 32110, 32079"
   }
  ],
  "journal": [
@@ -102780,6 +102859,17 @@
    "supprimes": 0,
    "message": "",
    "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-08_000508.md"
+  },
+  {
+   "date": "2026-12-09T00:05",
+   "statut": "changements",
+   "export": "export-fiches-rncp-v4-1-2026-12-08.zip",
+   "diplomes": 4412,
+   "ajoutes": 0,
+   "modifies": 12,
+   "supprimes": 0,
+   "message": "",
+   "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-09_000507.md"
   }
  ]
 }
