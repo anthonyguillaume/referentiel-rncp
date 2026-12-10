@@ -1,7 +1,7 @@
 {
  "version": 2,
- "derniere_execution": "2026-12-10T00:05:08.365935+01:00",
- "source_export": "export-fiches-rncp-v4-1-2026-12-09.zip",
+ "derniere_execution": "2026-12-11T00:05:07.890131+01:00",
+ "source_export": "export-fiches-rncp-v4-1-2026-12-10.zip",
  "reference": {
   "nom": "Liens CPF par formacode et diplômes.xlsx",
   "date": "2026-09-09"
@@ -7714,23 +7714,6 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
-  "RNCP41963": {
-   "intitule": "Chargé de développement marketing et communication",
-   "type": "",
-   "niveau": "Niveau 6",
-   "actif": true,
-   "date_fin": "2029-02-27",
-   "successeurs": [],
-   "formacodes": [
-    "34093",
-    "46301",
-    "34031"
-   ],
-   "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
-   "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
-  },
   "RNCP42050": {
    "intitule": "Chargé de développement marketing et communication",
    "type": "",
@@ -7743,6 +7726,23 @@
     "34026",
     "46301",
     "32135"
+   ],
+   "premiere_vue": "2026-09-09",
+   "dernier_changement": "2026-09-09",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
+  "RNCP41963": {
+   "intitule": "Chargé de développement marketing et communication",
+   "type": "",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2029-02-27",
+   "successeurs": [],
+   "formacodes": [
+    "34093",
+    "46301",
+    "34031"
    ],
    "premiere_vue": "2026-09-09",
    "dernier_changement": "2026-09-09",
@@ -37574,6 +37574,25 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 12543, 34052, 34054, 34554, 46354 → 34052, 32008, 34573, 46301"
   },
+  "RNCP43062": {
+   "intitule": "Gestion administrative et commerciale des organisations : Management de la performance globale",
+   "type": "BUT",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2032-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "32008",
+    "32654",
+    "33054",
+    "34025",
+    "46354"
+   ],
+   "premiere_vue": "2026-12-11",
+   "dernier_changement": "2026-12-11",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP41560": {
    "intitule": "Gestion administrative et commerciale des organisations : Management des activités culturelles, artistiques, sportives et de tourisme",
    "type": "BUT",
@@ -37603,16 +37622,16 @@
    "date_fin": "2032-08-31",
    "successeurs": [],
    "formacodes": [
-    "12543",
     "15457",
     "32096",
     "42627",
-    "45054"
+    "45054",
+    "32008"
    ],
    "premiere_vue": "2026-12-05",
-   "dernier_changement": "2026-12-05",
+   "dernier_changement": "2026-12-11",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 12543, 15457, 32096, 42627, 45054 → 15457, 32096, 42627, 45054, 32008"
   },
   "RNCP43030": {
    "intitule": "Gestion des entreprises et des administrations : Contrôle de gestion et pilotage de la performance",
@@ -38166,15 +38185,14 @@
    "successeurs": [],
    "formacodes": [
     "22254",
-    "22274",
     "22354",
-    "22454",
-    "22485"
+    "22485",
+    "22024"
    ],
    "premiere_vue": "2026-12-10",
-   "dernier_changement": "2026-12-10",
+   "dernier_changement": "2026-12-11",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 22254, 22274, 22354, 22454, 22485 → 22254, 22354, 22485, 22024"
   },
   "RNCP43098": {
    "intitule": "Génie civil - Construction durable : Travaux publics",
@@ -38873,16 +38891,15 @@
    "date_fin": "2032-08-31",
    "successeurs": [],
    "formacodes": [
-    "22654",
     "24154",
     "22211",
     "22642",
     "22636"
    ],
    "premiere_vue": "2026-12-06",
-   "dernier_changement": "2026-12-06",
+   "dernier_changement": "2026-12-11",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 22654, 24154, 22211, 22642, 22636 → 24154, 22211, 22642, 22636"
   },
   "RNCP43074": {
    "intitule": "Métiers de la transition et de l’efficacité énergétiques : Etudes et audits énergétiques",
@@ -38895,13 +38912,12 @@
     "24154",
     "22654",
     "22211",
-    "11461",
-    "22642"
+    "11461"
    ],
    "premiere_vue": "2026-12-06",
-   "dernier_changement": "2026-12-06",
+   "dernier_changement": "2026-12-11",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 24154, 22654, 22211, 11461, 22642 → 24154, 22654, 22211, 11461"
   },
   "RNCP43076": {
    "intitule": "Métiers de la transition et de l’efficacité énergétiques : Exploitation et maintenance des installations énergétiques",
@@ -38929,16 +38945,15 @@
    "date_fin": "2032-08-31",
    "successeurs": [],
    "formacodes": [
-    "24154",
     "24162",
     "12587",
     "22213",
     "31625"
    ],
    "premiere_vue": "2026-12-06",
-   "dernier_changement": "2026-12-06",
+   "dernier_changement": "2026-12-11",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 24154, 24162, 12587, 22213, 31625 → 24162, 12587, 22213, 31625"
   },
   "RNCP43045": {
    "intitule": "Métiers du multimédia et de l’Internet : Communication numérique et production de contenus",
@@ -39233,16 +39248,14 @@
    "date_fin": "2032-08-31",
    "successeurs": [],
    "formacodes": [
-    "24252",
-    "24273",
-    "31054",
     "31042",
+    "24273",
     "31006"
    ],
    "premiere_vue": "2026-12-05",
-   "dernier_changement": "2026-12-05",
+   "dernier_changement": "2026-12-11",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 24252, 24273, 31054, 31042, 31006 → 31042, 24273, 31006"
   },
   "RNCP43065": {
    "intitule": "Réseaux informatiques et télécommunications : Pilotage de projets de réseaux",
@@ -52654,6 +52667,25 @@
    ],
    "premiere_vue": "2026-09-09",
    "dernier_changement": "2026-09-09",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
+  "RNCP43109": {
+   "intitule": "Diplôme de l’Ecole d’économie et de sciences sociales quantitatives de Toulouse – TSE",
+   "type": "Grade_Master",
+   "niveau": "Niveau 7",
+   "actif": true,
+   "date_fin": "2030-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "11036",
+    "13027",
+    "11052",
+    "14256",
+    "13138"
+   ],
+   "premiere_vue": "2026-12-11",
+   "dernier_changement": "2026-12-11",
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
@@ -69371,6 +69403,24 @@
    ],
    "premiere_vue": "2026-09-09",
    "dernier_changement": "2026-09-09",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
+  "RNCP43108": {
+   "intitule": "Ingénieur diplômé de l'École Spéciale Militaire de Saint-Cyr",
+   "type": "Titre ingénieur",
+   "niveau": "Niveau 7",
+   "actif": true,
+   "date_fin": "2027-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "23641",
+    "24346",
+    "32062",
+    "15099"
+   ],
+   "premiere_vue": "2026-12-11",
+   "dernier_changement": "2026-12-11",
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
@@ -102603,6 +102653,69 @@
    "type": "Formacodes modifié",
    "avant": "22638, 31625, 22213, 22622, 22654",
    "apres": "22638, 31625, 22213, 22622"
+  },
+  {
+   "date": "2026-12-11",
+   "code": "RNCP43062",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Gestion administrative et commerciale des organisations : Management de la performance globale"
+  },
+  {
+   "date": "2026-12-11",
+   "code": "RNCP43108",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Ingénieur diplômé de l'École Spéciale Militaire de Saint-Cyr"
+  },
+  {
+   "date": "2026-12-11",
+   "code": "RNCP43109",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Diplôme de l’Ecole d’économie et de sciences sociales quantitatives de Toulouse – TSE"
+  },
+  {
+   "date": "2026-12-11",
+   "code": "RNCP43063",
+   "type": "Formacodes modifié",
+   "avant": "12543, 15457, 32096, 42627, 45054",
+   "apres": "15457, 32096, 42627, 45054, 32008"
+  },
+  {
+   "date": "2026-12-11",
+   "code": "RNCP43064",
+   "type": "Formacodes modifié",
+   "avant": "24252, 24273, 31054, 31042, 31006",
+   "apres": "31042, 24273, 31006"
+  },
+  {
+   "date": "2026-12-11",
+   "code": "RNCP43074",
+   "type": "Formacodes modifié",
+   "avant": "24154, 22654, 22211, 11461, 22642",
+   "apres": "24154, 22654, 22211, 11461"
+  },
+  {
+   "date": "2026-12-11",
+   "code": "RNCP43075",
+   "type": "Formacodes modifié",
+   "avant": "24154, 24162, 12587, 22213, 31625",
+   "apres": "24162, 12587, 22213, 31625"
+  },
+  {
+   "date": "2026-12-11",
+   "code": "RNCP43077",
+   "type": "Formacodes modifié",
+   "avant": "22654, 24154, 22211, 22642, 22636",
+   "apres": "24154, 22211, 22642, 22636"
+  },
+  {
+   "date": "2026-12-11",
+   "code": "RNCP43095",
+   "type": "Formacodes modifié",
+   "avant": "22254, 22274, 22354, 22454, 22485",
+   "apres": "22254, 22354, 22485, 22024"
   }
  ],
  "journal": [
@@ -103705,6 +103818,17 @@
    "supprimes": 0,
    "message": "",
    "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-10_000508.md"
+  },
+  {
+   "date": "2026-12-11T00:05",
+   "statut": "changements",
+   "export": "export-fiches-rncp-v4-1-2026-12-10.zip",
+   "diplomes": 4439,
+   "ajoutes": 3,
+   "modifies": 6,
+   "supprimes": 0,
+   "message": "",
+   "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-11_000507.md"
   }
  ]
 }
