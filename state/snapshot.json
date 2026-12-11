@@ -1,7 +1,7 @@
 {
  "version": 2,
- "derniere_execution": "2026-12-11T00:05:07.890131+01:00",
- "source_export": "export-fiches-rncp-v4-1-2026-12-10.zip",
+ "derniere_execution": "2026-12-12T00:05:08.459390+01:00",
+ "source_export": "export-fiches-rncp-v4-1-2026-12-11.zip",
  "reference": {
   "nom": "Liens CPF par formacode et diplômes.xlsx",
   "date": "2026-09-09"
@@ -14148,6 +14148,24 @@
    "evolution": "",
    "detail": ""
   },
+  "RNCP42972": {
+   "intitule": "Expert bancaire en ingénierie financière et patrimoniale",
+   "type": "",
+   "niveau": "Niveau 7",
+   "actif": true,
+   "date_fin": "2028-11-26",
+   "successeurs": [],
+   "formacodes": [
+    "41054",
+    "41062",
+    "32626",
+    "41077"
+   ],
+   "premiere_vue": "2026-12-12",
+   "dernier_changement": "2026-12-12",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP40234": {
    "intitule": "Expert big data engineer (MS)",
    "type": "",
@@ -20425,25 +20443,6 @@
    "evolution": "MODIFIÉ",
    "detail": "Fiche active : Oui → Non ; Remplacée par :  → RNCP42638"
   },
-  "RNCP42639": {
-   "intitule": "Manager des ressources humaines",
-   "type": "",
-   "niveau": "Niveau 7",
-   "actif": true,
-   "date_fin": "2031-07-17",
-   "successeurs": [],
-   "formacodes": [
-    "33054",
-    "32025",
-    "32154",
-    "32008",
-    "32089"
-   ],
-   "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
-   "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
-  },
   "RNCP38489": {
    "intitule": "Manager des ressources humaines",
    "type": "",
@@ -20460,21 +20459,6 @@
    "dernier_changement": "2026-12-02",
    "evolution": "MODIFIÉ",
    "detail": "Remplacée par :  → RNCP42997"
-  },
-  "RNCP41803": {
-   "intitule": "Manager des ressources humaines",
-   "type": "",
-   "niveau": "Niveau 7",
-   "actif": true,
-   "date_fin": "2030-12-18",
-   "successeurs": [],
-   "formacodes": [
-    "33054"
-   ],
-   "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
   },
   "RNCP38112": {
    "intitule": "Manager des ressources humaines",
@@ -20563,6 +20547,40 @@
    "dernier_changement": "2026-09-09",
    "evolution": "MODIFIÉ",
    "detail": "Fiche active : Oui → Non ; Remplacée par :  → RNCP41803"
+  },
+  "RNCP42639": {
+   "intitule": "Manager des ressources humaines",
+   "type": "",
+   "niveau": "Niveau 7",
+   "actif": true,
+   "date_fin": "2031-07-17",
+   "successeurs": [],
+   "formacodes": [
+    "33054",
+    "32025",
+    "32154",
+    "32008",
+    "32089"
+   ],
+   "premiere_vue": "2026-09-09",
+   "dernier_changement": "2026-09-09",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
+  "RNCP41803": {
+   "intitule": "Manager des ressources humaines",
+   "type": "",
+   "niveau": "Niveau 7",
+   "actif": true,
+   "date_fin": "2030-12-18",
+   "successeurs": [],
+   "formacodes": [
+    "33054"
+   ],
+   "premiere_vue": "2026-09-09",
+   "dernier_changement": "",
+   "evolution": "",
+   "detail": ""
   },
   "RNCP40244": {
    "intitule": "Manager des ressources humaines",
@@ -30400,6 +30418,21 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
+  "RNCP43110": {
+   "intitule": "Commis de cuisinie",
+   "type": "Autre",
+   "niveau": "Niveau 3",
+   "actif": true,
+   "date_fin": "2031-10-18",
+   "successeurs": [],
+   "formacodes": [
+    "42752"
+   ],
+   "premiere_vue": "2026-12-12",
+   "dernier_changement": "2026-12-12",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP42027": {
    "intitule": "Comptable des services financiers",
    "type": "Autre",
@@ -37287,6 +37320,24 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43107"
   },
+  "RNCP41553": {
+   "intitule": "Carrières sociales : Coordination et gestion des établissements et services sanitaires et sociaux",
+   "type": "BUT",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2027-08-31",
+   "successeurs": [
+    "RNCP43102"
+   ],
+   "formacodes": [
+    "43435",
+    "42082"
+   ],
+   "premiere_vue": "2026-09-09",
+   "dernier_changement": "2026-12-10",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43102"
+  },
   "RNCP43102": {
    "intitule": "Carrières sociales : Coordination et gestion des établissements et services sanitaires et sociaux",
    "type": "BUT",
@@ -37306,24 +37357,6 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
-  "RNCP41553": {
-   "intitule": "Carrières sociales : Coordination et gestion des établissements et services sanitaires et sociaux",
-   "type": "BUT",
-   "niveau": "Niveau 6",
-   "actif": true,
-   "date_fin": "2027-08-31",
-   "successeurs": [
-    "RNCP43102"
-   ],
-   "formacodes": [
-    "43435",
-    "42082"
-   ],
-   "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-12-10",
-   "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43102"
-  },
   "RNCP43105": {
    "intitule": "Carrières sociales : Education spécialisée",
    "type": "BUT",
@@ -37333,25 +37366,6 @@
    "successeurs": [],
    "formacodes": [
     "44072"
-   ],
-   "premiere_vue": "2026-12-10",
-   "dernier_changement": "2026-12-10",
-   "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
-  },
-  "RNCP43101": {
-   "intitule": "Carrières sociales : Villes et territoires durables",
-   "type": "BUT",
-   "niveau": "Niveau 6",
-   "actif": true,
-   "date_fin": "2032-08-31",
-   "successeurs": [],
-   "formacodes": [
-    "14256",
-    "12534",
-    "12578",
-    "12522",
-    "12547"
    ],
    "premiere_vue": "2026-12-10",
    "dernier_changement": "2026-12-10",
@@ -37378,6 +37392,25 @@
    "dernier_changement": "2026-12-10",
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43101"
+  },
+  "RNCP43101": {
+   "intitule": "Carrières sociales : Villes et territoires durables",
+   "type": "BUT",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2032-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "14256",
+    "12534",
+    "12578",
+    "12522",
+    "12547"
+   ],
+   "premiere_vue": "2026-12-10",
+   "dernier_changement": "2026-12-10",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP41554": {
    "intitule": "Carrières sociales : Éducation spécialisée",
@@ -37436,25 +37469,6 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43084"
   },
-  "RNCP43085": {
-   "intitule": "Chimie : Chimie industrielle",
-   "type": "BUT",
-   "niveau": "Niveau 6",
-   "actif": true,
-   "date_fin": "2032-08-31",
-   "successeurs": [],
-   "formacodes": [
-    "11576",
-    "11594",
-    "11561",
-    "11557",
-    "11534"
-   ],
-   "premiere_vue": "2026-12-10",
-   "dernier_changement": "2026-12-10",
-   "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
-  },
   "RNCP41557": {
    "intitule": "Chimie : Chimie industrielle",
    "type": "BUT",
@@ -37475,6 +37489,25 @@
    "dernier_changement": "2026-12-10",
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43085"
+  },
+  "RNCP43085": {
+   "intitule": "Chimie : Chimie industrielle",
+   "type": "BUT",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2032-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "11576",
+    "11594",
+    "11561",
+    "11557",
+    "11534"
+   ],
+   "premiere_vue": "2026-12-10",
+   "dernier_changement": "2026-12-10",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP41558": {
    "intitule": "Chimie : Matériaux et produits formulés",
@@ -37910,16 +37943,16 @@
    "date_fin": "2032-08-31",
    "successeurs": [],
    "formacodes": [
-    "21570",
     "12081",
     "21543",
     "21554",
-    "31654"
+    "31654",
+    "12046"
    ],
    "premiere_vue": "2026-12-10",
-   "dernier_changement": "2026-12-10",
+   "dernier_changement": "2026-12-12",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 21570, 12081, 21543, 21554, 31654 → 12081, 21543, 21554, 31654, 12046"
   },
   "RNCP41568": {
    "intitule": "Génie biologique : Sciences de l'environnement et écotechnologies",
@@ -38203,13 +38236,12 @@
    "successeurs": [],
    "formacodes": [
     "22054",
-    "22274",
-    "22254"
+    "22274"
    ],
    "premiere_vue": "2026-12-10",
-   "dernier_changement": "2026-12-10",
+   "dernier_changement": "2026-12-12",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 22054, 22274, 22254 → 22054, 22274"
   },
   "RNCP43079": {
    "intitule": "Génie industriel et maintenance : Ingénierie des systèmes pluritechniques",
@@ -46041,15 +46073,17 @@
    "niveau": "Niveau 6",
    "actif": false,
    "date_fin": "2026-11-01",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43111"
+   ],
    "formacodes": [
     "15436",
     "15474"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-11-04",
+   "dernier_changement": "2026-12-12",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre ; Fiche active : Oui → Non"
+   "detail": "Nouvelle fiche dans le périmètre ; Fiche active : Oui → Non ; Remplacée par :  → RNCP43111"
   },
   "RNCP36040": {
    "intitule": "Diplôme d’Etat supérieur de la jeunesse, de l’éducation populaire et du sport spécialité « performance sportive » mention « sports de contact »",
@@ -46515,6 +46549,22 @@
    ],
    "premiere_vue": "2026-09-13",
    "dernier_changement": "2026-09-13",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
+  "RNCP43111": {
+   "intitule": "spécialité « direction de la performance sportive » mention « hockey sur glace »",
+   "type": "DESJEPS",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2031-11-19",
+   "successeurs": [],
+   "formacodes": [
+    "15436",
+    "15474"
+   ],
+   "premiere_vue": "2026-12-12",
+   "dernier_changement": "2026-12-12",
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
@@ -102716,6 +102766,48 @@
    "type": "Formacodes modifié",
    "avant": "22254, 22274, 22354, 22454, 22485",
    "apres": "22254, 22354, 22485, 22024"
+  },
+  {
+   "date": "2026-12-12",
+   "code": "RNCP42972",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Expert bancaire en ingénierie financière et patrimoniale"
+  },
+  {
+   "date": "2026-12-12",
+   "code": "RNCP43110",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Commis de cuisinie"
+  },
+  {
+   "date": "2026-12-12",
+   "code": "RNCP43111",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "spécialité « direction de la performance sportive » mention « hockey sur glace »"
+  },
+  {
+   "date": "2026-12-12",
+   "code": "RNCP36039",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43111"
+  },
+  {
+   "date": "2026-12-12",
+   "code": "RNCP43096",
+   "type": "Formacodes modifié",
+   "avant": "21570, 12081, 21543, 21554, 31654",
+   "apres": "12081, 21543, 21554, 31654, 12046"
+  },
+  {
+   "date": "2026-12-12",
+   "code": "RNCP43098",
+   "type": "Formacodes modifié",
+   "avant": "22054, 22274, 22254",
+   "apres": "22054, 22274"
   }
  ],
  "journal": [
@@ -103829,6 +103921,17 @@
    "supprimes": 0,
    "message": "",
    "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-11_000507.md"
+  },
+  {
+   "date": "2026-12-12T00:05",
+   "statut": "changements",
+   "export": "export-fiches-rncp-v4-1-2026-12-11.zip",
+   "diplomes": 4442,
+   "ajoutes": 3,
+   "modifies": 3,
+   "supprimes": 0,
+   "message": "",
+   "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-12_000508.md"
   }
  ]
 }
