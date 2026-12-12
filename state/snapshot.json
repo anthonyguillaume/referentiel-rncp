@@ -1,7 +1,7 @@
 {
  "version": 2,
- "derniere_execution": "2026-12-12T00:05:08.459390+01:00",
- "source_export": "export-fiches-rncp-v4-1-2026-12-11.zip",
+ "derniere_execution": "2026-12-13T00:05:09.323641+01:00",
+ "source_export": "export-fiches-rncp-v4-1-2026-12-12.zip",
  "reference": {
   "nom": "Liens CPF par formacode et diplômes.xlsx",
   "date": "2026-09-09"
@@ -14156,15 +14156,14 @@
    "date_fin": "2028-11-26",
    "successeurs": [],
    "formacodes": [
-    "41054",
     "41062",
     "32626",
     "41077"
    ],
    "premiere_vue": "2026-12-12",
-   "dernier_changement": "2026-12-12",
+   "dernier_changement": "2026-12-13",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 41054, 41062, 32626, 41077 → 41062, 32626, 41077"
   },
   "RNCP40234": {
    "intitule": "Expert big data engineer (MS)",
@@ -35765,14 +35764,31 @@
    "niveau": "Niveau 5",
    "actif": true,
    "date_fin": "2027-08-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43114"
+   ],
    "formacodes": [
     "46324"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-13",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43114"
+  },
+  "RNCP43114": {
+   "intitule": "Edition",
+   "type": "BTS",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2030-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "46324"
+   ],
+   "premiere_vue": "2026-12-13",
+   "dernier_changement": "2026-12-13",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP41007": {
    "intitule": "Electrotechnique",
@@ -35909,15 +35925,17 @@
    "niveau": "Niveau 5",
    "actif": true,
    "date_fin": "2028-12-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43120"
+   ],
    "formacodes": [
     "22654",
     "22499"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-13",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43120"
   },
   "RNCP37956": {
    "intitule": "Fonderie",
@@ -36000,6 +36018,22 @@
    "dernier_changement": "",
    "evolution": "",
    "detail": ""
+  },
+  "RNCP43120": {
+   "intitule": "Génie climatique des bâtiments",
+   "type": "BTS",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2032-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "22654",
+    "22499"
+   ],
+   "premiere_vue": "2026-12-13",
+   "dernier_changement": "2026-12-13",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP39085": {
    "intitule": "Géologie appliquée",
@@ -36271,6 +36305,21 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
+  "RNCP43117": {
+   "intitule": "Métiers de l'audiovisuel option métiers du son",
+   "type": "BTS",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2030-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "46236"
+   ],
+   "premiere_vue": "2026-12-13",
+   "dernier_changement": "2026-12-13",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP37964": {
    "intitule": "Métiers de l'eau",
    "type": "BTS",
@@ -36430,14 +36479,31 @@
    "niveau": "Niveau 5",
    "actif": true,
    "date_fin": "2027-08-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43115"
+   ],
    "formacodes": [
     "46244"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-13",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43115"
+  },
+  "RNCP43115": {
+   "intitule": "Métiers de l’audiovisuel option gestion de la production",
+   "type": "BTS",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2030-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "46244"
+   ],
+   "premiere_vue": "2026-12-13",
+   "dernier_changement": "2026-12-13",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP37021": {
    "intitule": "Métiers de l’audiovisuel option métiers de l’image",
@@ -36445,14 +36511,31 @@
    "niveau": "Niveau 5",
    "actif": true,
    "date_fin": "2027-08-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43116"
+   ],
    "formacodes": [
     "46281"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-13",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43116"
+  },
+  "RNCP43116": {
+   "intitule": "Métiers de l’audiovisuel option métiers de l’image",
+   "type": "BTS",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2030-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "46281"
+   ],
+   "premiere_vue": "2026-12-13",
+   "dernier_changement": "2026-12-13",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP37020": {
    "intitule": "Métiers de l’audiovisuel option métiers du montage et de la postproduction",
@@ -36460,14 +36543,31 @@
    "niveau": "Niveau 5",
    "actif": true,
    "date_fin": "2027-08-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43119"
+   ],
    "formacodes": [
     "46269"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-13",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43119"
+  },
+  "RNCP43119": {
+   "intitule": "Métiers de l’audiovisuel option métiers du montage et de la postproduction",
+   "type": "BTS",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2030-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "46269"
+   ],
+   "premiere_vue": "2026-12-13",
+   "dernier_changement": "2026-12-13",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP37196": {
    "intitule": "Métiers de l’audiovisuel option métiers du son",
@@ -36475,14 +36575,16 @@
    "niveau": "Niveau 5",
    "actif": true,
    "date_fin": "2027-08-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43117"
+   ],
    "formacodes": [
     "46236"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-13",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43117"
   },
   "RNCP37022": {
    "intitule": "Métiers de l’audiovisuel option techniques d’ingénierie et exploitation des équipements",
@@ -36490,14 +36592,31 @@
    "niveau": "Niveau 5",
    "actif": true,
    "date_fin": "2027-08-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43118"
+   ],
    "formacodes": [
     "46233"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-13",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43118"
+  },
+  "RNCP43118": {
+   "intitule": "Métiers de l’audiovisuel option techniques d’ingénierie et exploitation des équipements",
+   "type": "BTS",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2030-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "46233"
+   ],
+   "premiere_vue": "2026-12-13",
+   "dernier_changement": "2026-12-13",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP37375": {
    "intitule": "Métiers de l’esthétique, de la cosmétique et de la parfumerie",
@@ -44472,21 +44591,6 @@
    "evolution": "MODIFIÉ",
    "detail": "Fiche active : Oui → Non ; Remplacée par :  → RNCP42424"
   },
-  "RNCP41744": {
-   "intitule": "Conseiller en économie sociale familiale",
-   "type": "DE",
-   "niveau": "Niveau 6",
-   "actif": true,
-   "date_fin": "2031-08-31",
-   "successeurs": [],
-   "formacodes": [
-    "44084"
-   ],
-   "premiere_vue": "2026-09-17",
-   "dernier_changement": "2026-09-17",
-   "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
-  },
   "RNCP42424": {
    "intitule": "Conseiller en économie sociale familiale",
    "type": "DE",
@@ -44496,6 +44600,21 @@
    "successeurs": [
     "RNCP41744"
    ],
+   "formacodes": [
+    "44084"
+   ],
+   "premiere_vue": "2026-09-17",
+   "dernier_changement": "2026-09-17",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
+  "RNCP41744": {
+   "intitule": "Conseiller en économie sociale familiale",
+   "type": "DE",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2031-08-31",
+   "successeurs": [],
    "formacodes": [
     "44084"
    ],
@@ -57016,13 +57135,12 @@
     "13231",
     "13277",
     "13274",
-    "13237",
-    "13267"
+    "13237"
    ],
    "premiere_vue": "2026-12-10",
-   "dernier_changement": "2026-12-10",
+   "dernier_changement": "2026-12-13",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 13231, 13277, 13274, 13237, 13267 → 13231, 13277, 13274, 13237"
   },
   "RNCP38168": {
    "intitule": "Droit international (fiche nationale)",
@@ -102808,6 +102926,118 @@
    "type": "Formacodes modifié",
    "avant": "22054, 22274, 22254",
    "apres": "22054, 22274"
+  },
+  {
+   "date": "2026-12-13",
+   "code": "RNCP43114",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Edition"
+  },
+  {
+   "date": "2026-12-13",
+   "code": "RNCP43115",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Métiers de l’audiovisuel option gestion de la production"
+  },
+  {
+   "date": "2026-12-13",
+   "code": "RNCP43116",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Métiers de l’audiovisuel option métiers de l’image"
+  },
+  {
+   "date": "2026-12-13",
+   "code": "RNCP43117",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Métiers de l'audiovisuel option métiers du son"
+  },
+  {
+   "date": "2026-12-13",
+   "code": "RNCP43118",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Métiers de l’audiovisuel option techniques d’ingénierie et exploitation des équipements"
+  },
+  {
+   "date": "2026-12-13",
+   "code": "RNCP43119",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Métiers de l’audiovisuel option métiers du montage et de la postproduction"
+  },
+  {
+   "date": "2026-12-13",
+   "code": "RNCP43120",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Génie climatique des bâtiments"
+  },
+  {
+   "date": "2026-12-13",
+   "code": "RNCP36965",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43114"
+  },
+  {
+   "date": "2026-12-13",
+   "code": "RNCP37019",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43115"
+  },
+  {
+   "date": "2026-12-13",
+   "code": "RNCP37020",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43119"
+  },
+  {
+   "date": "2026-12-13",
+   "code": "RNCP37021",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43116"
+  },
+  {
+   "date": "2026-12-13",
+   "code": "RNCP37022",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43118"
+  },
+  {
+   "date": "2026-12-13",
+   "code": "RNCP37196",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43117"
+  },
+  {
+   "date": "2026-12-13",
+   "code": "RNCP38361",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43120"
+  },
+  {
+   "date": "2026-12-13",
+   "code": "RNCP42972",
+   "type": "Formacodes modifié",
+   "avant": "41054, 41062, 32626, 41077",
+   "apres": "41062, 32626, 41077"
+  },
+  {
+   "date": "2026-12-13",
+   "code": "RNCP43104",
+   "type": "Formacodes modifié",
+   "avant": "13231, 13277, 13274, 13237, 13267",
+   "apres": "13231, 13277, 13274, 13237"
   }
  ],
  "journal": [
@@ -103932,6 +104162,17 @@
    "supprimes": 0,
    "message": "",
    "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-12_000508.md"
+  },
+  {
+   "date": "2026-12-13T00:05",
+   "statut": "changements",
+   "export": "export-fiches-rncp-v4-1-2026-12-12.zip",
+   "diplomes": 4449,
+   "ajoutes": 7,
+   "modifies": 9,
+   "supprimes": 0,
+   "message": "",
+   "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-13_000509.md"
   }
  ]
 }
