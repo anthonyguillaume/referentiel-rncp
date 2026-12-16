@@ -1,7 +1,7 @@
 {
  "version": 2,
- "derniere_execution": "2026-12-16T00:05:07.599077+01:00",
- "source_export": "export-fiches-rncp-v4-1-2026-12-15.zip",
+ "derniere_execution": "2026-12-17T00:05:10.996555+01:00",
+ "source_export": "export-fiches-rncp-v4-1-2026-12-16.zip",
  "reference": {
   "nom": "Liens CPF par formacode et diplômes.xlsx",
   "date": "2026-09-09"
@@ -36359,14 +36359,31 @@
    "niveau": "Niveau 5",
    "actif": true,
    "date_fin": "2027-08-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43122"
+   ],
    "formacodes": [
     "42050"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-17",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43122"
+  },
+  "RNCP43122": {
+   "intitule": "Métiers de la coiffure",
+   "type": "BTS",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2030-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "42050"
+   ],
+   "premiere_vue": "2026-12-17",
+   "dernier_changement": "2026-12-17",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP35803": {
    "intitule": "Métiers de la mesure",
@@ -103098,6 +103115,20 @@
    "type": "Formacodes modifié",
    "avant": "22654, 22499",
    "apres": "22654, 22499, 22211"
+  },
+  {
+   "date": "2026-12-17",
+   "code": "RNCP43122",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Métiers de la coiffure"
+  },
+  {
+   "date": "2026-12-17",
+   "code": "RNCP37963",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43122"
   }
  ],
  "journal": [
@@ -104266,6 +104297,17 @@
    "supprimes": 0,
    "message": "",
    "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-16_000507.md"
+  },
+  {
+   "date": "2026-12-17T00:05",
+   "statut": "changements",
+   "export": "export-fiches-rncp-v4-1-2026-12-16.zip",
+   "diplomes": 4451,
+   "ajoutes": 1,
+   "modifies": 1,
+   "supprimes": 0,
+   "message": "",
+   "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-17_000510.md"
   }
  ]
 }
