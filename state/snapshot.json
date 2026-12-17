@@ -1,7 +1,7 @@
 {
  "version": 2,
- "derniere_execution": "2026-12-17T00:05:10.996555+01:00",
- "source_export": "export-fiches-rncp-v4-1-2026-12-16.zip",
+ "derniere_execution": "2026-12-18T00:05:07.372679+01:00",
+ "source_export": "export-fiches-rncp-v4-1-2026-12-17.zip",
  "reference": {
   "nom": "Liens CPF par formacode et diplômes.xlsx",
   "date": "2026-09-09"
@@ -147,7 +147,7 @@
    "intitule": "Administrateur systèmes et réseaux",
    "type": "",
    "niveau": "Niveau 6",
-   "actif": true,
+   "actif": false,
    "date_fin": "2026-12-15",
    "successeurs": [
     "RNCP42837"
@@ -160,9 +160,9 @@
     "24220"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-10-06",
+   "dernier_changement": "2026-12-18",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP42837"
+   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP42837 ; Fiche active : Oui → Non"
   },
   "RNCP39996": {
    "intitule": "Administrateur systèmes et réseaux",
@@ -2733,7 +2733,7 @@
    "intitule": "CQP Ajusteur assembleur de structures aéronefs",
    "type": "",
    "niveau": "Niveau 3",
-   "actif": true,
+   "actif": false,
    "date_fin": "2026-12-15",
    "successeurs": [
     "RNCP42657"
@@ -2742,9 +2742,9 @@
     "23035"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
+   "dernier_changement": "2026-12-18",
    "evolution": "MODIFIÉ",
-   "detail": "Remplacée par :  → RNCP42657"
+   "detail": "Remplacée par :  → RNCP42657 ; Fiche active : Oui → Non"
   },
   "RNCP42657": {
    "intitule": "CQP Ajusteur assembleur de structures aéronefs",
@@ -2848,14 +2848,33 @@
    "niveau": "Niveau 4",
    "actif": true,
    "date_fin": "2026-12-21",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43149"
+   ],
    "formacodes": [
     "32130"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-18",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43149"
+  },
+  "RNCP43149": {
+   "intitule": "CQP Animateur d'équipe (CQPI)",
+   "type": "",
+   "niveau": "Niveau 4",
+   "actif": true,
+   "date_fin": "2031-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "32130",
+    "32110",
+    "31652"
+   ],
+   "premiere_vue": "2026-12-18",
+   "dernier_changement": "2026-12-18",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP40914": {
    "intitule": "CQP Animateur de badminton",
@@ -3573,21 +3592,39 @@
    "evolution": "",
    "detail": ""
   },
+  "RNCP43154": {
+   "intitule": "CQP Conducteur d'équipement industriel Caoutchouc",
+   "type": "",
+   "niveau": "Niveau 3",
+   "actif": true,
+   "date_fin": "2029-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "22839",
+    "31620"
+   ],
+   "premiere_vue": "2026-12-18",
+   "dernier_changement": "2026-12-18",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP39995": {
    "intitule": "CQP Conducteur d'équipement industriel caoutchouc",
    "type": "",
    "niveau": "Niveau 3",
    "actif": true,
    "date_fin": "2026-12-18",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43154"
+   ],
    "formacodes": [
     "22839",
     "31620"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-18",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43154"
   },
   "RNCP39739": {
    "intitule": "CQP Conducteur de ligne dans la transformation laitière",
@@ -4041,6 +4078,25 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
+  "RNCP43144": {
+   "intitule": "CQP Coordinateur d'écoproduction",
+   "type": "",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2029-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "46264",
+    "46274",
+    "46244",
+    "12536",
+    "12537"
+   ],
+   "premiere_vue": "2026-12-18",
+   "dernier_changement": "2026-12-18",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP41784": {
    "intitule": "CQP Coordinateur de ligne ou d'îlot",
    "type": "",
@@ -4246,15 +4302,17 @@
    "niveau": "Niveau 3",
    "actif": false,
    "date_fin": "2026-11-15",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43143"
+   ],
    "formacodes": [
     "15436",
     "15407"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-11-18",
+   "dernier_changement": "2026-12-18",
    "evolution": "MODIFIÉ",
-   "detail": "Fiche active : Oui → Non"
+   "detail": "Fiche active : Oui → Non ; Remplacée par :  → RNCP43143"
   },
   "RNCP41456": {
    "intitule": "CQP Educateur de vie scolaire",
@@ -4842,6 +4900,22 @@
    ],
    "premiere_vue": "2026-09-09",
    "dernier_changement": "2026-09-09",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
+  "RNCP43143": {
+   "intitule": "CQP Moniteur assistant de tennis",
+   "type": "",
+   "niveau": "Niveau 3",
+   "actif": true,
+   "date_fin": "2029-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "15436",
+    "15407"
+   ],
+   "premiere_vue": "2026-12-18",
+   "dernier_changement": "2026-12-18",
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
@@ -7543,6 +7617,25 @@
    "dernier_changement": "2026-09-23",
    "evolution": "MODIFIÉ",
    "detail": "Fiche active : Oui → Non"
+  },
+  "RNCP43124": {
+   "intitule": "Chargé de développement commercial, marketing et événementiel sport",
+   "type": "",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2029-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "15457",
+    "34052",
+    "34085",
+    "42008",
+    "46340"
+   ],
+   "premiere_vue": "2026-12-18",
+   "dernier_changement": "2026-12-18",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP40279": {
    "intitule": "Chargé de développement d'activités touristiques",
@@ -10326,7 +10419,10 @@
    "niveau": "Niveau 6",
    "actif": true,
    "date_fin": "2027-02-09",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43139",
+    "RNCP43140"
+   ],
    "formacodes": [
     "31025",
     "31035",
@@ -10335,7 +10431,24 @@
     "31052"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
+   "dernier_changement": "2026-12-18",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43139, RNCP43140"
+  },
+  "RNCP43140": {
+   "intitule": "Concepteur développeur en science des données (Data Scientist)",
+   "type": "",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2028-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "31026",
+    "31028",
+    "31035"
+   ],
+   "premiere_vue": "2026-12-18",
+   "dernier_changement": "2026-12-18",
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
@@ -11604,6 +11717,23 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
+  "RNCP43139": {
+   "intitule": "Data Analyst",
+   "type": "",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2028-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "31025",
+    "31035",
+    "31052"
+   ],
+   "premiere_vue": "2026-12-18",
+   "dernier_changement": "2026-12-18",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP37422": {
    "intitule": "Data Engineer",
    "type": "",
@@ -12420,16 +12550,34 @@
    "niveau": "Niveau 7",
    "actif": true,
    "date_fin": "2027-02-09",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43128"
+   ],
    "formacodes": [
     "46090",
     "46217",
     "46003"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-18",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43128"
+  },
+  "RNCP43128": {
+   "intitule": "Directeur artistique",
+   "type": "",
+   "niveau": "Niveau 7",
+   "actif": true,
+   "date_fin": "2029-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "46217",
+    "46081"
+   ],
+   "premiere_vue": "2026-12-18",
+   "dernier_changement": "2026-12-18",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP39251": {
    "intitule": "Directeur artistique de projets en communication visuelle",
@@ -14186,7 +14334,7 @@
    "intitule": "Expert conseil en gestion de patrimoine",
    "type": "",
    "niveau": "Niveau 7",
-   "actif": true,
+   "actif": false,
    "date_fin": "2026-12-15",
    "successeurs": [
     "RNCP42859"
@@ -14195,9 +14343,9 @@
     "41014"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-10-06",
+   "dernier_changement": "2026-12-18",
    "evolution": "MODIFIÉ",
-   "detail": "Remplacée par :  → RNCP42859"
+   "detail": "Remplacée par :  → RNCP42859 ; Fiche active : Oui → Non"
   },
   "RNCP38949": {
    "intitule": "Expert conseil en gestion de patrimoine",
@@ -16281,12 +16429,12 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
-  "RNCP38837": {
-   "intitule": "Expert en systèmes d'information sécurisés (Cloud ou Big Data)",
+  "RNCP43150": {
+   "intitule": "Expert en systèmes d'information sécurisés (Cloud ou Big Data & IA)",
    "type": "",
    "niveau": "Niveau 7",
    "actif": true,
-   "date_fin": "2027-03-27",
+   "date_fin": "2031-12-15",
    "successeurs": [],
    "formacodes": [
     "31023",
@@ -16294,10 +16442,30 @@
     "31006",
     "31096"
    ],
-   "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
+   "premiere_vue": "2026-12-18",
+   "dernier_changement": "2026-12-18",
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
+  },
+  "RNCP38837": {
+   "intitule": "Expert en systèmes d'information sécurisés (Cloud ou Big Data)",
+   "type": "",
+   "niveau": "Niveau 7",
+   "actif": true,
+   "date_fin": "2027-03-27",
+   "successeurs": [
+    "RNCP43150"
+   ],
+   "formacodes": [
+    "31023",
+    "31032",
+    "31006",
+    "31096"
+   ],
+   "premiere_vue": "2026-09-09",
+   "dernier_changement": "2026-12-18",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43150"
   },
   "RNCP39394": {
    "intitule": "Expert en systèmes d’information et sécurité",
@@ -18576,6 +18744,23 @@
    "evolution": "MODIFIÉ",
    "detail": "Fiche active : Oui → Non ; Remplacée par :  → RNCP42321"
   },
+  "RNCP43132": {
+   "intitule": "Manager de contenu audiovisuel",
+   "type": "",
+   "niveau": "Niveau 7",
+   "actif": true,
+   "date_fin": "2029-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "46244",
+    "46301",
+    "34074"
+   ],
+   "premiere_vue": "2026-12-18",
+   "dernier_changement": "2026-12-18",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP39396": {
    "intitule": "Manager de grands projets de changement (MS)",
    "type": "",
@@ -18738,6 +18923,23 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
+  "RNCP43135": {
+   "intitule": "Manager de l'événementiel",
+   "type": "",
+   "niveau": "Niveau 7",
+   "actif": true,
+   "date_fin": "2029-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "46340",
+    "32135",
+    "42008"
+   ],
+   "premiere_vue": "2026-12-18",
+   "dernier_changement": "2026-12-18",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP39255": {
    "intitule": "Manager de la chaîne logistique",
    "type": "",
@@ -18844,16 +19046,19 @@
    "niveau": "Niveau 7",
    "actif": true,
    "date_fin": "2031-06-26",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43132",
+    "RNCP43135"
+   ],
    "formacodes": [
     "46301",
     "32037",
     "34074"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
+   "dernier_changement": "2026-12-18",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43132, RNCP43135"
   },
   "RNCP38498": {
    "intitule": "Manager de la communication",
@@ -19427,6 +19632,23 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
+  "RNCP43147": {
+   "intitule": "Manager de la transformation SI",
+   "type": "",
+   "niveau": "Niveau 7",
+   "actif": true,
+   "date_fin": "2029-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "31094",
+    "31095",
+    "31008"
+   ],
+   "premiere_vue": "2026-12-18",
+   "dernier_changement": "2026-12-18",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP38591": {
    "intitule": "Manager de la transformation digitale",
    "type": "",
@@ -19636,16 +19858,18 @@
    "niveau": "Niveau 7",
    "actif": true,
    "date_fin": "2027-02-09",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43147"
+   ],
    "formacodes": [
     "31094",
     "31095",
     "31008"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-18",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43147"
   },
   "RNCP37270": {
    "intitule": "Manager de programmes internationaux - humanitaire et développement",
@@ -23020,15 +23244,33 @@
    "niveau": "Niveau 4",
    "actif": false,
    "date_fin": "2026-11-15",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43123"
+   ],
    "formacodes": [
     "15436",
     "15426"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-11-18",
+   "dernier_changement": "2026-12-18",
    "evolution": "MODIFIÉ",
-   "detail": "Fiche active : Oui → Non"
+   "detail": "Fiche active : Oui → Non ; Remplacée par :  → RNCP43123"
+  },
+  "RNCP43123": {
+   "intitule": "Moniteur de football",
+   "type": "",
+   "niveau": "Niveau 4",
+   "actif": true,
+   "date_fin": "2031-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "15436",
+    "15426"
+   ],
+   "premiere_vue": "2026-12-18",
+   "dernier_changement": "2026-12-18",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP40260": {
    "intitule": "Moniteur de padel",
@@ -23045,6 +23287,22 @@
    "dernier_changement": "",
    "evolution": "",
    "detail": ""
+  },
+  "RNCP43153": {
+   "intitule": "Moniteur de tennis",
+   "type": "",
+   "niveau": "Niveau 4",
+   "actif": true,
+   "date_fin": "2029-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "15436",
+    "15407"
+   ],
+   "premiere_vue": "2026-12-18",
+   "dernier_changement": "2026-12-18",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP40597": {
    "intitule": "Moniteur professionnel de karaté, wushu et disciplines associées",
@@ -23780,12 +24038,29 @@
    "niveau": "Niveau 4",
    "actif": true,
    "date_fin": "2026-12-21",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43136"
+   ],
    "formacodes": [
     "22013"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
+   "dernier_changement": "2026-12-18",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43136"
+  },
+  "RNCP43136": {
+   "intitule": "Opérateur voie ferrée",
+   "type": "",
+   "niveau": "Niveau 4",
+   "actif": true,
+   "date_fin": "2031-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "22013"
+   ],
+   "premiere_vue": "2026-12-18",
+   "dernier_changement": "2026-12-18",
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
@@ -24791,6 +25066,23 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
+  "RNCP43146": {
+   "intitule": "Responsable commercial en vins",
+   "type": "",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2029-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "21540",
+    "34593",
+    "34026"
+   ],
+   "premiere_vue": "2026-12-18",
+   "dernier_changement": "2026-12-18",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP41794": {
    "intitule": "Responsable commercial et marketing dans la filière vins et spiritueux (MS)",
    "type": "",
@@ -24972,15 +25264,17 @@
    "niveau": "Niveau 6",
    "actif": true,
    "date_fin": "2027-02-09",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43146"
+   ],
    "formacodes": [
     "34593",
     "34026"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-18",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43146"
   },
   "RNCP36472": {
    "intitule": "Responsable d'activités en environnement nucléaire",
@@ -26008,7 +26302,7 @@
    "intitule": "Responsable d’affaires immobilières",
    "type": "",
    "niveau": "Niveau 6",
-   "actif": true,
+   "actif": false,
    "date_fin": "2026-12-15",
    "successeurs": [],
    "formacodes": [
@@ -26017,9 +26311,9 @@
     "42184"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-18",
+   "evolution": "MODIFIÉ",
+   "detail": "Fiche active : Oui → Non"
   },
   "RNCP36888": {
    "intitule": "Responsable d’établissements médicaux et médico-sociaux",
@@ -28619,16 +28913,16 @@
    "intitule": "Technicien en pharmacie et cosmétique industrielles",
    "type": "",
    "niveau": "Niveau 4",
-   "actif": true,
+   "actif": false,
    "date_fin": "2026-12-15",
    "successeurs": [],
    "formacodes": [
     "31620"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-18",
+   "evolution": "MODIFIÉ",
+   "detail": "Fiche active : Oui → Non"
   },
   "RNCP38119": {
    "intitule": "Technicien en réemploi, réparation et revalorisation d'appareils de gros électroménager",
@@ -29347,7 +29641,9 @@
    "niveau": "Niveau 5",
    "actif": true,
    "date_fin": "2027-04-25",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43148"
+   ],
    "formacodes": [
     "34581",
     "23622",
@@ -29356,9 +29652,28 @@
     "42027"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-18",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43148"
+  },
+  "RNCP43148": {
+   "intitule": "Technico-commercial de l'industrie et des services nautiques",
+   "type": "",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2031-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "34581",
+    "42027",
+    "23622",
+    "34582",
+    "34076"
+   ],
+   "premiere_vue": "2026-12-18",
+   "dernier_changement": "2026-12-18",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP39088": {
    "intitule": "Testeur logiciels",
@@ -35992,14 +36307,31 @@
    "niveau": "Niveau 5",
    "actif": true,
    "date_fin": "2027-12-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43157"
+   ],
    "formacodes": [
     "35007"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-18",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43157"
+  },
+  "RNCP43157": {
+   "intitule": "Gestion de la PME",
+   "type": "BTS",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2032-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "35007"
+   ],
+   "premiere_vue": "2026-12-18",
+   "dernier_changement": "2026-12-18",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP38365": {
    "intitule": "Gestion des transports et logistique associée",
@@ -36821,21 +37153,39 @@
    "evolution": "",
    "detail": ""
   },
+  "RNCP43156": {
+   "intitule": "Professions immobilières",
+   "type": "BTS",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2031-12-31",
+   "successeurs": [],
+   "formacodes": [
+    "42158",
+    "42133"
+   ],
+   "premiere_vue": "2026-12-18",
+   "dernier_changement": "2026-12-18",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP38380": {
    "intitule": "Professions immobilières",
    "type": "BTS",
    "niveau": "Niveau 5",
    "actif": true,
    "date_fin": "2026-12-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43156"
+   ],
    "formacodes": [
     "42158",
     "42133"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-18",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43156"
   },
   "RNCP37376": {
    "intitule": "Prothésiste dentaire",
@@ -103129,6 +103479,272 @@
    "type": "Remplacée par modifié",
    "avant": "",
    "apres": "RNCP43122"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP43123",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Moniteur de football"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP43124",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Chargé de développement commercial, marketing et événementiel sport"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP43128",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Directeur artistique"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP43132",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Manager de contenu audiovisuel"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP43135",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Manager de l'événementiel"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP43136",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Opérateur voie ferrée"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP43139",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Data Analyst"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP43140",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Concepteur développeur en science des données (Data Scientist)"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP43143",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "CQP Moniteur assistant de tennis"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP43144",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "CQP Coordinateur d'écoproduction"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP43146",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Responsable commercial en vins"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP43147",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Manager de la transformation SI"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP43148",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Technico-commercial de l'industrie et des services nautiques"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP43149",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "CQP Animateur d'équipe (CQPI)"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP43150",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Expert en systèmes d'information sécurisés (Cloud ou Big Data & IA)"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP43153",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Moniteur de tennis"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP43154",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "CQP Conducteur d'équipement industriel Caoutchouc"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP43156",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Professions immobilières"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP43157",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Gestion de la PME"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP36073",
+   "type": "Fiche active modifié",
+   "avant": "Oui",
+   "apres": "Non"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP36074",
+   "type": "Fiche active modifié",
+   "avant": "Oui",
+   "apres": "Non"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP36075",
+   "type": "Fiche active modifié",
+   "avant": "Oui",
+   "apres": "Non"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP36085",
+   "type": "Fiche active modifié",
+   "avant": "Oui",
+   "apres": "Non"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP36086",
+   "type": "Fiche active modifié",
+   "avant": "Oui",
+   "apres": "Non"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP36393",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43148"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP38275",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43143"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP38292",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43123"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP38363",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43157"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP38380",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43156"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP38453",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43149"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP38508",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43136"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP38589",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43128"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP38599",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43147"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP38604",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43146"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP38616",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43139, RNCP43140"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP38837",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43150"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP39995",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43154"
+  },
+  {
+   "date": "2026-12-18",
+   "code": "RNCP42474",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43132, RNCP43135"
   }
  ],
  "journal": [
@@ -104308,6 +104924,17 @@
    "supprimes": 0,
    "message": "",
    "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-17_000510.md"
+  },
+  {
+   "date": "2026-12-18T00:05",
+   "statut": "changements",
+   "export": "export-fiches-rncp-v4-1-2026-12-17.zip",
+   "diplomes": 4470,
+   "ajoutes": 19,
+   "modifies": 19,
+   "supprimes": 0,
+   "message": "",
+   "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-18_000507.md"
   }
  ]
 }
