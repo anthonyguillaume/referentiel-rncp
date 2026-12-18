@@ -1,7 +1,7 @@
 {
  "version": 2,
- "derniere_execution": "2026-12-18T00:05:07.372679+01:00",
- "source_export": "export-fiches-rncp-v4-1-2026-12-17.zip",
+ "derniere_execution": "2026-12-19T00:05:07.207235+01:00",
+ "source_export": "export-fiches-rncp-v4-1-2026-12-18.zip",
  "reference": {
   "nom": "Liens CPF par formacode et diplômes.xlsx",
   "date": "2026-09-09"
@@ -921,14 +921,33 @@
    "niveau": "Niveau 3",
    "actif": true,
    "date_fin": "2026-12-21",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43138"
+   ],
    "formacodes": [
     "42608",
     "42024",
     "12032"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
+   "dernier_changement": "2026-12-19",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43138"
+  },
+  "RNCP43138": {
+   "intitule": "Animalier en parc zoologique",
+   "type": "",
+   "niveau": "Niveau 4",
+   "actif": true,
+   "date_fin": "2029-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "42608",
+    "42024",
+    "12032"
+   ],
+   "premiere_vue": "2026-12-19",
+   "dernier_changement": "2026-12-19",
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
@@ -4873,6 +4892,22 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP42957 ; Fiche active : Oui → Non"
   },
+  "RNCP43142": {
+   "intitule": "CQP Menuisier industriel - fabrication de fenêtres et portes",
+   "type": "",
+   "niveau": "Niveau 3",
+   "actif": true,
+   "date_fin": "2029-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "22435",
+    "22468"
+   ],
+   "premiere_vue": "2026-12-19",
+   "dernier_changement": "2026-12-19",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP38794": {
    "intitule": "CQP Metteur au point en emboutissage",
    "type": "",
@@ -5789,6 +5824,21 @@
    "dernier_changement": "",
    "evolution": "",
    "detail": ""
+  },
+  "RNCP43134": {
+   "intitule": "CQP Ouvrier en construction d'ouvrages paysagers",
+   "type": "",
+   "niveau": "Niveau 3",
+   "actif": true,
+   "date_fin": "2029-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "21046"
+   ],
+   "premiere_vue": "2026-12-19",
+   "dernier_changement": "2026-12-19",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP42061": {
    "intitule": "CQP Ouvrier qualifié de fabrication en boulangerie, viennoiserie, pâtisserie",
@@ -7807,6 +7857,23 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
+  "RNCP41963": {
+   "intitule": "Chargé de développement marketing et communication",
+   "type": "",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2029-02-27",
+   "successeurs": [],
+   "formacodes": [
+    "34093",
+    "46301",
+    "34031"
+   ],
+   "premiere_vue": "2026-09-09",
+   "dernier_changement": "2026-09-09",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP42050": {
    "intitule": "Chargé de développement marketing et communication",
    "type": "",
@@ -7819,23 +7886,6 @@
     "34026",
     "46301",
     "32135"
-   ],
-   "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
-   "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
-  },
-  "RNCP41963": {
-   "intitule": "Chargé de développement marketing et communication",
-   "type": "",
-   "niveau": "Niveau 6",
-   "actif": true,
-   "date_fin": "2029-02-27",
-   "successeurs": [],
-   "formacodes": [
-    "34093",
-    "46301",
-    "34031"
    ],
    "premiere_vue": "2026-09-09",
    "dernier_changement": "2026-09-09",
@@ -18352,7 +18402,9 @@
    "niveau": "Niveau 7",
    "actif": true,
    "date_fin": "2026-12-21",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43133"
+   ],
    "formacodes": [
     "34024",
     "31845",
@@ -18360,7 +18412,25 @@
     "32025"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
+   "dernier_changement": "2026-12-19",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43133"
+  },
+  "RNCP43133": {
+   "intitule": "Manager achats et supply chain",
+   "type": "",
+   "niveau": "Niveau 7",
+   "actif": true,
+   "date_fin": "2029-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "34024",
+    "31845",
+    "31436",
+    "32025"
+   ],
+   "premiere_vue": "2026-12-19",
+   "dernier_changement": "2026-12-19",
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
@@ -21499,24 +21569,6 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
-  "RNCP39987": {
-   "intitule": "Manager du développement international",
-   "type": "",
-   "niveau": "Niveau 7",
-   "actif": true,
-   "date_fin": "2029-12-18",
-   "successeurs": [],
-   "formacodes": [
-    "32136",
-    "32005",
-    "34285",
-    "34240"
-   ],
-   "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
-   "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
-  },
   "RNCP40352": {
    "intitule": "Manager du développement international",
    "type": "",
@@ -21534,6 +21586,24 @@
    "dernier_changement": "",
    "evolution": "",
    "detail": ""
+  },
+  "RNCP39987": {
+   "intitule": "Manager du développement international",
+   "type": "",
+   "niveau": "Niveau 7",
+   "actif": true,
+   "date_fin": "2029-12-18",
+   "successeurs": [],
+   "formacodes": [
+    "32136",
+    "32005",
+    "34285",
+    "34240"
+   ],
+   "premiere_vue": "2026-09-09",
+   "dernier_changement": "2026-09-09",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP36380": {
    "intitule": "Manager du développement international mode et luxe",
@@ -25265,6 +25335,7 @@
    "actif": true,
    "date_fin": "2027-02-09",
    "successeurs": [
+    "RNCP43145",
     "RNCP43146"
    ],
    "formacodes": [
@@ -25272,9 +25343,25 @@
     "34026"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-12-18",
+   "dernier_changement": "2026-12-19",
    "evolution": "MODIFIÉ",
-   "detail": "Remplacée par :  → RNCP43146"
+   "detail": "Remplacée par :  → RNCP43145, RNCP43146"
+  },
+  "RNCP43145": {
+   "intitule": "Responsable d'activités commerciales",
+   "type": "",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2029-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "34593",
+    "34026"
+   ],
+   "premiere_vue": "2026-12-19",
+   "dernier_changement": "2026-12-19",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP36472": {
    "intitule": "Responsable d'activités en environnement nucléaire",
@@ -26536,21 +26623,39 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
+  "RNCP43130": {
+   "intitule": "Responsable en management d'unité de production et de projets",
+   "type": "",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2031-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "32135",
+    "32079"
+   ],
+   "premiere_vue": "2026-12-19",
+   "dernier_changement": "2026-12-19",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP36288": {
    "intitule": "Responsable en management d'unité et de projet",
    "type": "",
    "niveau": "Niveau 6",
    "actif": true,
    "date_fin": "2027-03-25",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43130"
+   ],
    "formacodes": [
     "32135",
     "32079"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
+   "dernier_changement": "2026-12-19",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43130"
   },
   "RNCP40895": {
    "intitule": "Responsable en management et développement d’établissement de santé ou médico-social",
@@ -28915,14 +29020,31 @@
    "niveau": "Niveau 4",
    "actif": false,
    "date_fin": "2026-12-15",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43127"
+   ],
    "formacodes": [
     "31620"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-12-18",
+   "dernier_changement": "2026-12-19",
    "evolution": "MODIFIÉ",
-   "detail": "Fiche active : Oui → Non"
+   "detail": "Fiche active : Oui → Non ; Remplacée par :  → RNCP43127"
+  },
+  "RNCP43127": {
+   "intitule": "Technicien en pharmacie et cosmétique industrielles",
+   "type": "",
+   "niveau": "Niveau 4",
+   "actif": true,
+   "date_fin": "2031-12-15",
+   "successeurs": [],
+   "formacodes": [
+    "31620"
+   ],
+   "premiere_vue": "2026-12-19",
+   "dernier_changement": "2026-12-19",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP38119": {
    "intitule": "Technicien en réemploi, réparation et revalorisation d'appareils de gros électroménager",
@@ -35526,6 +35648,23 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP42917"
   },
+  "RNCP43162": {
+   "intitule": "Administration, management et ressources humaines",
+   "type": "BTS",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2032-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "32139",
+    "32142",
+    "32145"
+   ],
+   "premiere_vue": "2026-12-19",
+   "dernier_changement": "2026-12-19",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP38218": {
    "intitule": "Architectures en métal : conception et réalisation",
    "type": "BTS",
@@ -36064,14 +36203,31 @@
    "niveau": "Niveau 5",
    "actif": true,
    "date_fin": "2027-07-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43159"
+   ],
    "formacodes": [
     "44084"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-19",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43159"
+  },
+  "RNCP43159": {
+   "intitule": "Economie sociale familiale",
+   "type": "BTS",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2032-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "44084"
+   ],
+   "premiere_vue": "2026-12-19",
+   "dernier_changement": "2026-12-19",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP43114": {
    "intitule": "Edition",
@@ -36188,7 +36344,9 @@
    "niveau": "Niveau 5",
    "actif": true,
    "date_fin": "2028-12-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43169"
+   ],
    "formacodes": [
     "23021",
     "31652",
@@ -36197,9 +36355,9 @@
     "31606"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-19",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43169"
   },
   "RNCP35809": {
    "intitule": "Finition, aménagement des bâtiments : conception et réalisation",
@@ -36241,16 +36399,18 @@
    "actif": true,
    "date_fin": "2028-12-31",
    "successeurs": [
-    "RNCP43120"
+    "RNCP43120",
+    "RNCP43163",
+    "RNCP43165"
    ],
    "formacodes": [
     "22654",
     "22499"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-12-13",
+   "dernier_changement": "2026-12-19",
    "evolution": "MODIFIÉ",
-   "detail": "Remplacée par :  → RNCP43120"
+   "detail": "Remplacée par :  → RNCP43120, RNCP43163, RNCP43165"
   },
   "RNCP37956": {
    "intitule": "Fonderie",
@@ -36300,6 +36460,23 @@
    "dernier_changement": "",
    "evolution": "",
    "detail": ""
+  },
+  "RNCP43165": {
+   "intitule": "Froid, climatisation et transition énergétique",
+   "type": "BTS",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2032-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "22604",
+    "22499",
+    "22635"
+   ],
+   "premiere_vue": "2026-12-19",
+   "dernier_changement": "2026-12-19",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP38363": {
    "intitule": "Gestion de la PME",
@@ -36593,16 +36770,34 @@
    "niveau": "Niveau 5",
    "actif": true,
    "date_fin": "2027-08-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43168"
+   ],
    "formacodes": [
     "23677",
     "31754",
     "11452"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-19",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43168"
+  },
+  "RNCP43168": {
+   "intitule": "Motorisations toutes énergies",
+   "type": "BTS",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2032-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "23677",
+    "11452"
+   ],
+   "premiere_vue": "2026-12-19",
+   "dernier_changement": "2026-12-19",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP36969": {
    "intitule": "Mécatronique navale",
@@ -36987,6 +37182,25 @@
    "evolution": "",
    "detail": ""
   },
+  "RNCP43169": {
+   "intitule": "Métiers des polymères et composites",
+   "type": "BTS",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2032-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "23021",
+    "31652",
+    "23064",
+    "31454",
+    "31606"
+   ],
+   "premiere_vue": "2026-12-19",
+   "dernier_changement": "2026-12-19",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP39944": {
    "intitule": "Métiers des services à l'environnement",
    "type": "BTS",
@@ -37090,20 +37304,37 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
+  "RNCP43161": {
+   "intitule": "Photographie",
+   "type": "BTS",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2031-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "46278"
+   ],
+   "premiere_vue": "2026-12-19",
+   "dernier_changement": "2026-12-19",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP36970": {
    "intitule": "Photographie",
    "type": "BTS",
    "niveau": "Niveau 5",
    "actif": true,
    "date_fin": "2027-08-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43161"
+   ],
    "formacodes": [
     "46278"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-19",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43161"
   },
   "RNCP38543": {
    "intitule": "Photonique : Technologies et Sciences de la Lumière",
@@ -37137,6 +37368,22 @@
    "dernier_changement": "",
    "evolution": "",
    "detail": ""
+  },
+  "RNCP43163": {
+   "intitule": "Pilotage intelligent des bâtiments communicants",
+   "type": "BTS",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2032-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "22654",
+    "22499"
+   ],
+   "premiere_vue": "2026-12-19",
+   "dernier_changement": "2026-12-19",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP40039": {
    "intitule": "Podo-orthésiste",
@@ -37208,15 +37455,33 @@
    "niveau": "Niveau 5",
    "actif": true,
    "date_fin": "2027-08-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43160"
+   ],
    "formacodes": [
     "44022",
     "43454"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-19",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43160"
+  },
+  "RNCP43160": {
+   "intitule": "Services et prestations des secteurs sanitaire et social",
+   "type": "BTS",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2032-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "44022",
+    "43454"
+   ],
+   "premiere_vue": "2026-12-19",
+   "dernier_changement": "2026-12-19",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP40792": {
    "intitule": "Services informatiques aux organisations, Option A : « Solutions d’infrastructure, systèmes et réseaux » ; Option B : « Solutions logicielles et applications métiers »",
@@ -37240,16 +37505,18 @@
    "niveau": "Niveau 5",
    "actif": true,
    "date_fin": "2027-12-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43162"
+   ],
    "formacodes": [
     "32139",
     "32142",
     "32145"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-19",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43162"
   },
   "RNCP38578": {
    "intitule": "Systèmes constructifs bois et habitat",
@@ -39263,24 +39530,6 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 31854, 31845, 31844, 31822 → 31822, 31844"
   },
-  "RNCP43024": {
-   "intitule": "Mesures physiques : Matériaux et contrôles physico-chimiques",
-   "type": "BUT",
-   "niveau": "Niveau 6",
-   "actif": true,
-   "date_fin": "2032-08-31",
-   "successeurs": [],
-   "formacodes": [
-    "11502",
-    "11454",
-    "31371",
-    "22854"
-   ],
-   "premiere_vue": "2026-12-04",
-   "dernier_changement": "2026-12-04",
-   "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
-  },
   "RNCP41593": {
    "intitule": "Mesures physiques : Matériaux et contrôles physico-chimiques",
    "type": "BUT",
@@ -39300,6 +39549,24 @@
    "dernier_changement": "2026-12-04",
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43024"
+  },
+  "RNCP43024": {
+   "intitule": "Mesures physiques : Matériaux et contrôles physico-chimiques",
+   "type": "BUT",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2032-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "11502",
+    "11454",
+    "31371",
+    "22854"
+   ],
+   "premiere_vue": "2026-12-04",
+   "dernier_changement": "2026-12-04",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP41594": {
    "intitule": "Mesures physiques : Mesures et analyses environnementales",
@@ -51742,6 +52009,25 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
+  "RNCP43164": {
+   "intitule": "Coordinateur technique en matériaux bio et géo sourcés pour des projets de construction durable et responsable",
+   "type": "Grade_Licence",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2030-08-31",
+   "successeurs": [],
+   "formacodes": [
+    "22803",
+    "22852",
+    "22211",
+    "22250",
+    "22212"
+   ],
+   "premiere_vue": "2026-12-19",
+   "dernier_changement": "2026-12-19",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP42405": {
    "intitule": "Diplôme d'affaires internationales",
    "type": "Grade_Licence",
@@ -55012,12 +55298,33 @@
    "niveau": "Niveau 6",
    "actif": true,
    "date_fin": "2026-12-31",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43167"
+   ],
    "formacodes": [
     "31845"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
+   "dernier_changement": "2026-12-19",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre ; Remplacée par :  → RNCP43167"
+  },
+  "RNCP43167": {
+   "intitule": "Logistique et pilotage des flux (fiche nationale)",
+   "type": "Licence Professionnelle",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2031-12-31",
+   "successeurs": [],
+   "formacodes": [
+    "31845",
+    "31834",
+    "31662",
+    "31663",
+    "34024"
+   ],
+   "premiere_vue": "2026-12-19",
+   "dernier_changement": "2026-12-19",
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
@@ -65239,14 +65546,33 @@
    "niveau": "Niveau 5",
    "actif": true,
    "date_fin": "2027-02-15",
-   "successeurs": [],
+   "successeurs": [
+    "RNCP43170"
+   ],
    "formacodes": [
     "31624"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-19",
+   "evolution": "MODIFIÉ",
+   "detail": "Remplacée par :  → RNCP43170"
+  },
+  "RNCP43170": {
+   "intitule": "Technicien supérieur de maintenance industrielle",
+   "type": "TP",
+   "niveau": "Niveau 5",
+   "actif": true,
+   "date_fin": "2029-02-14",
+   "successeurs": [],
+   "formacodes": [
+    "31624",
+    "31635",
+    "24431"
+   ],
+   "premiere_vue": "2026-12-19",
+   "dernier_changement": "2026-12-19",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP39174": {
    "intitule": "Technicien supérieur des méthodes d'industrialisation",
@@ -103745,6 +104071,230 @@
    "type": "Remplacée par modifié",
    "avant": "",
    "apres": "RNCP43132, RNCP43135"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP43127",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Technicien en pharmacie et cosmétique industrielles"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP43130",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Responsable en management d'unité de production et de projets"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP43133",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Manager achats et supply chain"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP43134",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "CQP Ouvrier en construction d'ouvrages paysagers"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP43138",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Animalier en parc zoologique"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP43142",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "CQP Menuisier industriel - fabrication de fenêtres et portes"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP43145",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Responsable d'activités commerciales"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP43159",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Economie sociale familiale"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP43160",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Services et prestations des secteurs sanitaire et social"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP43161",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Photographie"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP43162",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Administration, management et ressources humaines"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP43163",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Pilotage intelligent des bâtiments communicants"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP43164",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Coordinateur technique en matériaux bio et géo sourcés pour des projets de construction durable et responsable"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP43165",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Froid, climatisation et transition énergétique"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP43167",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Logistique et pilotage des flux (fiche nationale)"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP43168",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Motorisations toutes énergies"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP43169",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Métiers des polymères et composites"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP43170",
+   "type": "Fiche ajoutée",
+   "avant": "",
+   "apres": "Technicien supérieur de maintenance industrielle"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP36085",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43127"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP36247",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43170"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP36288",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43130"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP36938",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43159"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP36939",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43160"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP36966",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43168"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP36970",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43161"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP38361",
+   "type": "Remplacée par modifié",
+   "avant": "RNCP43120",
+   "apres": "RNCP43120, RNCP43163, RNCP43165"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP38364",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43162"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP38416",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43169"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP38483",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43138"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP38488",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43133"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP38604",
+   "type": "Remplacée par modifié",
+   "avant": "RNCP43146",
+   "apres": "RNCP43145, RNCP43146"
+  },
+  {
+   "date": "2026-12-19",
+   "code": "RNCP40064",
+   "type": "Remplacée par modifié",
+   "avant": "",
+   "apres": "RNCP43167"
   }
  ],
  "journal": [
@@ -104935,6 +105485,17 @@
    "supprimes": 0,
    "message": "",
    "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-18_000507.md"
+  },
+  {
+   "date": "2026-12-19T00:05",
+   "statut": "changements",
+   "export": "export-fiches-rncp-v4-1-2026-12-18.zip",
+   "diplomes": 4488,
+   "ajoutes": 18,
+   "modifies": 14,
+   "supprimes": 0,
+   "message": "",
+   "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-19_000507.md"
   }
  ]
 }
