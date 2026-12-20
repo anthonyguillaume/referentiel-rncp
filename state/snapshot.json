@@ -1,7 +1,7 @@
 {
  "version": 2,
- "derniere_execution": "2026-12-20T00:05:25.003349+01:00",
- "source_export": "export-fiches-rncp-v4-1-2026-12-19.zip",
+ "derniere_execution": "2026-12-21T00:05:07.367011+01:00",
+ "source_export": "export-fiches-rncp-v4-1-2026-12-20.zip",
  "reference": {
   "nom": "Liens CPF par formacode et diplômes.xlsx",
   "date": "2026-09-09"
@@ -3648,7 +3648,7 @@
    "intitule": "CQP Conducteur d'équipement industriel caoutchouc",
    "type": "",
    "niveau": "Niveau 3",
-   "actif": true,
+   "actif": false,
    "date_fin": "2026-12-18",
    "successeurs": [
     "RNCP43154"
@@ -3658,9 +3658,9 @@
     "31620"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-12-18",
+   "dernier_changement": "2026-12-21",
    "evolution": "MODIFIÉ",
-   "detail": "Remplacée par :  → RNCP43154"
+   "detail": "Remplacée par :  → RNCP43154 ; Fiche active : Oui → Non"
   },
   "RNCP39739": {
    "intitule": "CQP Conducteur de ligne dans la transformation laitière",
@@ -13408,7 +13408,7 @@
    "intitule": "Décorateur",
    "type": "",
    "niveau": "Niveau 5",
-   "actif": true,
+   "actif": false,
    "date_fin": "2026-12-18",
    "successeurs": [],
    "formacodes": [
@@ -13416,9 +13416,9 @@
     "45015"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-21",
+   "evolution": "MODIFIÉ",
+   "detail": "Fiche active : Oui → Non"
   },
   "RNCP40869": {
    "intitule": "Décorateur d’intérieur et aménagement d’espace",
@@ -17181,7 +17181,7 @@
    "intitule": "Gestionnaire comptable et financier",
    "type": "",
    "niveau": "Niveau 6",
-   "actif": true,
+   "actif": false,
    "date_fin": "2026-12-18",
    "successeurs": [],
    "formacodes": [
@@ -17190,9 +17190,9 @@
     "32611"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-21",
+   "evolution": "MODIFIÉ",
+   "detail": "Fiche active : Oui → Non"
   },
   "RNCP37435": {
    "intitule": "Gestionnaire d'affaires immobilières",
@@ -21527,7 +21527,7 @@
    "intitule": "Manager du développement des ressources humaines",
    "type": "",
    "niveau": "Niveau 7",
-   "actif": true,
+   "actif": false,
    "date_fin": "2026-12-18",
    "successeurs": [],
    "formacodes": [
@@ -21535,9 +21535,9 @@
     "33036"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
+   "dernier_changement": "2026-12-21",
    "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
+   "detail": "Nouvelle fiche dans le périmètre ; Fiche active : Oui → Non"
   },
   "RNCP39864": {
    "intitule": "Manager du développement des ressources humaines",
@@ -64432,6 +64432,22 @@
    "evolution": "",
    "detail": ""
   },
+  "RNCP42020": {
+   "intitule": "Responsable d'établissement touristique",
+   "type": "TP",
+   "niveau": "Niveau 6",
+   "actif": true,
+   "date_fin": "2031-05-24",
+   "successeurs": [],
+   "formacodes": [
+    "42627",
+    "42766"
+   ],
+   "premiere_vue": "2026-09-09",
+   "dernier_changement": "2026-09-09",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP35527": {
    "intitule": "Responsable d'établissement touristique",
    "type": "TP",
@@ -64448,22 +64464,6 @@
    "dernier_changement": "2026-09-09",
    "evolution": "MODIFIÉ",
    "detail": "Fiche active : Oui → Non ; Remplacée par :  → RNCP42020"
-  },
-  "RNCP42020": {
-   "intitule": "Responsable d'établissement touristique",
-   "type": "TP",
-   "niveau": "Niveau 6",
-   "actif": true,
-   "date_fin": "2031-05-24",
-   "successeurs": [],
-   "formacodes": [
-    "42627",
-    "42766"
-   ],
-   "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
-   "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP41873": {
    "intitule": "Responsable de chantier de dépollution pyrotechnique",
@@ -104588,6 +104588,34 @@
    "type": "Formacodes modifié",
    "avant": "31624, 31635, 24431",
    "apres": "31624, 24431"
+  },
+  {
+   "date": "2026-12-21",
+   "code": "RNCP39973",
+   "type": "Fiche active modifié",
+   "avant": "Oui",
+   "apres": "Non"
+  },
+  {
+   "date": "2026-12-21",
+   "code": "RNCP39995",
+   "type": "Fiche active modifié",
+   "avant": "Oui",
+   "apres": "Non"
+  },
+  {
+   "date": "2026-12-21",
+   "code": "RNCP39997",
+   "type": "Fiche active modifié",
+   "avant": "Oui",
+   "apres": "Non"
+  },
+  {
+   "date": "2026-12-21",
+   "code": "RNCP40003",
+   "type": "Fiche active modifié",
+   "avant": "Oui",
+   "apres": "Non"
   }
  ],
  "journal": [
@@ -105800,6 +105828,17 @@
    "supprimes": 0,
    "message": "",
    "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-20_000525.md"
+  },
+  {
+   "date": "2026-12-21T00:05",
+   "statut": "changements",
+   "export": "export-fiches-rncp-v4-1-2026-12-20.zip",
+   "diplomes": 4497,
+   "ajoutes": 0,
+   "modifies": 4,
+   "supprimes": 0,
+   "message": "",
+   "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-21_000507.md"
   }
  ]
 }
