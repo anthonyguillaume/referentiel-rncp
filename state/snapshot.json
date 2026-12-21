@@ -1,7 +1,7 @@
 {
  "version": 2,
- "derniere_execution": "2026-12-21T00:05:07.367011+01:00",
- "source_export": "export-fiches-rncp-v4-1-2026-12-20.zip",
+ "derniere_execution": "2026-12-22T00:05:07.862999+01:00",
+ "source_export": "export-fiches-rncp-v4-1-2026-12-21.zip",
  "reference": {
   "nom": "Liens CPF par formacode et diplômes.xlsx",
   "date": "2026-09-09"
@@ -61609,6 +61609,21 @@
    "evolution": "",
    "detail": ""
   },
+  "RNCP42139": {
+   "intitule": "Carreleur-chapiste",
+   "type": "TP",
+   "niveau": "Niveau 3",
+   "actif": true,
+   "date_fin": "2031-05-23",
+   "successeurs": [],
+   "formacodes": [
+    "22440"
+   ],
+   "premiere_vue": "2026-09-17",
+   "dernier_changement": "2026-09-17",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP35509": {
    "intitule": "Carreleur-chapiste",
    "type": "TP",
@@ -61625,21 +61640,6 @@
    "dernier_changement": "2026-09-09",
    "evolution": "MODIFIÉ",
    "detail": "Fiche active : Oui → Non ; Remplacée par :  → RNCP42139"
-  },
-  "RNCP42139": {
-   "intitule": "Carreleur-chapiste",
-   "type": "TP",
-   "niveau": "Niveau 3",
-   "actif": true,
-   "date_fin": "2031-05-23",
-   "successeurs": [],
-   "formacodes": [
-    "22440"
-   ],
-   "premiere_vue": "2026-09-17",
-   "dernier_changement": "2026-09-17",
-   "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP41532": {
    "intitule": "Carrossier réparateur",
@@ -61773,6 +61773,23 @@
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre"
   },
+  "RNCP42765": {
+   "intitule": "Chargé de travaux en réseaux électriques aériens et souterrains",
+   "type": "TP",
+   "niveau": "Niveau 4",
+   "actif": true,
+   "date_fin": "2027-11-20",
+   "successeurs": [],
+   "formacodes": [
+    "24158",
+    "24086",
+    "24089"
+   ],
+   "premiere_vue": "2026-09-09",
+   "dernier_changement": "2026-09-09",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre"
+  },
   "RNCP35825": {
    "intitule": "Chargé de travaux en réseaux électriques aériens et souterrains",
    "type": "TP",
@@ -61791,23 +61808,6 @@
    "dernier_changement": "2026-11-23",
    "evolution": "MODIFIÉ",
    "detail": "Remplacée par :  → RNCP42765 ; Fiche active : Oui → Non"
-  },
-  "RNCP42765": {
-   "intitule": "Chargé de travaux en réseaux électriques aériens et souterrains",
-   "type": "TP",
-   "niveau": "Niveau 4",
-   "actif": true,
-   "date_fin": "2027-11-20",
-   "successeurs": [],
-   "formacodes": [
-    "24158",
-    "24086",
-    "24089"
-   ],
-   "premiere_vue": "2026-09-09",
-   "dernier_changement": "2026-09-09",
-   "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre"
   },
   "RNCP42032": {
    "intitule": "Chargé d’affaires du bâtiment",
@@ -105839,6 +105839,17 @@
    "supprimes": 0,
    "message": "",
    "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-21_000507.md"
+  },
+  {
+   "date": "2026-12-22T00:05",
+   "statut": "sans_changement",
+   "export": "export-fiches-rncp-v4-1-2026-12-21.zip",
+   "diplomes": 4497,
+   "ajoutes": 0,
+   "modifies": 0,
+   "supprimes": 0,
+   "message": "",
+   "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-22_000507.md"
   }
  ]
 }
