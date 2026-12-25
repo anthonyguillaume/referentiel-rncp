@@ -1,7 +1,7 @@
 {
  "version": 2,
- "derniere_execution": "2026-12-25T00:05:06.358847+01:00",
- "source_export": "export-fiches-rncp-v4-1-2026-12-24.zip",
+ "derniere_execution": "2026-12-26T00:05:08.026596+01:00",
+ "source_export": "export-fiches-rncp-v4-1-2026-12-25.zip",
  "reference": {
   "nom": "Liens CPF par formacode et diplômes.xlsx",
   "date": "2026-09-09"
@@ -33416,12 +33416,14 @@
    "date_fin": "2027-08-31",
    "successeurs": [],
    "formacodes": [
-    "44054"
+    "44054",
+    "42056",
+    "12523"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-26",
+   "evolution": "MODIFIÉ",
+   "detail": "Formacodes : 44054 → 44054, 42056, 12523"
   },
   "RNCP35185": {
    "intitule": "Technicien conseil vente en alimentation (produits alimentaires et boissons)",
@@ -105126,6 +105128,13 @@
    "type": "Formacodes modifié",
    "avant": "15422",
    "apres": "15436, 15422"
+  },
+  {
+   "date": "2026-12-26",
+   "code": "RNCP36788",
+   "type": "Formacodes modifié",
+   "avant": "44054",
+   "apres": "44054, 42056, 12523"
   }
  ],
  "journal": [
@@ -106393,6 +106402,17 @@
    "supprimes": 0,
    "message": "",
    "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-25_000506.md"
+  },
+  {
+   "date": "2026-12-26T00:05",
+   "statut": "changements",
+   "export": "export-fiches-rncp-v4-1-2026-12-25.zip",
+   "diplomes": 4503,
+   "ajoutes": 0,
+   "modifies": 1,
+   "supprimes": 0,
+   "message": "",
+   "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-26_000508.md"
   }
  ]
 }
