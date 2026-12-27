@@ -1,7 +1,7 @@
 {
  "version": 2,
- "derniere_execution": "2026-12-27T00:05:09.991642+01:00",
- "source_export": "export-fiches-rncp-v4-1-2026-12-26.zip",
+ "derniere_execution": "2026-12-28T00:05:07.813856+01:00",
+ "source_export": "export-fiches-rncp-v4-1-2026-12-27.zip",
  "reference": {
   "nom": "Liens CPF par formacode et diplômes.xlsx",
   "date": "2026-09-09"
@@ -106424,6 +106424,17 @@
    "supprimes": 0,
    "message": "",
    "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-27_000509.md"
+  },
+  {
+   "date": "2026-12-28T00:05",
+   "statut": "sans_changement",
+   "export": "export-fiches-rncp-v4-1-2026-12-27.zip",
+   "diplomes": 4503,
+   "ajoutes": 0,
+   "modifies": 0,
+   "supprimes": 0,
+   "message": "",
+   "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-28_000507.md"
   }
  ]
 }
