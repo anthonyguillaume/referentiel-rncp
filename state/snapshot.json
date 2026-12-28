@@ -1,7 +1,7 @@
 {
  "version": 2,
- "derniere_execution": "2026-12-28T00:05:07.813856+01:00",
- "source_export": "export-fiches-rncp-v4-1-2026-12-27.zip",
+ "derniere_execution": "2026-12-29T00:05:10.978333+01:00",
+ "source_export": "export-fiches-rncp-v4-1-2026-12-28.zip",
  "reference": {
   "nom": "Liens CPF par formacode et diplômes.xlsx",
   "date": "2026-09-09"
@@ -65412,16 +65412,16 @@
    "intitule": "Technicien de maintenance d'engins et de matériels « machinisme agricole »",
    "type": "TP",
    "niveau": "Niveau 4",
-   "actif": true,
+   "actif": false,
    "date_fin": "2026-12-26",
    "successeurs": [],
    "formacodes": [
     "21011"
    ],
    "premiere_vue": "2026-09-09",
-   "dernier_changement": "",
-   "evolution": "",
-   "detail": ""
+   "dernier_changement": "2026-12-29",
+   "evolution": "MODIFIÉ",
+   "detail": "Fiche active : Oui → Non"
   },
   "RNCP38081": {
    "intitule": "Technicien de maintenance d'équipements de confort climatique",
@@ -105135,6 +105135,13 @@
    "type": "Formacodes modifié",
    "avant": "44054",
    "apres": "44054, 42056, 12523"
+  },
+  {
+   "date": "2026-12-29",
+   "code": "RNCP39892",
+   "type": "Fiche active modifié",
+   "avant": "Oui",
+   "apres": "Non"
   }
  ],
  "journal": [
@@ -106435,6 +106442,17 @@
    "supprimes": 0,
    "message": "",
    "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-28_000507.md"
+  },
+  {
+   "date": "2026-12-29T00:05",
+   "statut": "changements",
+   "export": "export-fiches-rncp-v4-1-2026-12-28.zip",
+   "diplomes": 4503,
+   "ajoutes": 0,
+   "modifies": 1,
+   "supprimes": 0,
+   "message": "",
+   "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-29_000510.md"
   }
  ]
 }
