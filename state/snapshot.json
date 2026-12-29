@@ -1,7 +1,7 @@
 {
  "version": 2,
- "derniere_execution": "2026-12-29T00:05:10.978333+01:00",
- "source_export": "export-fiches-rncp-v4-1-2026-12-28.zip",
+ "derniere_execution": "2026-12-30T00:05:07.947504+01:00",
+ "source_export": "export-fiches-rncp-v4-1-2026-12-29.zip",
  "reference": {
   "nom": "Liens CPF par formacode et diplômes.xlsx",
   "date": "2026-09-09"
@@ -15014,6 +15014,25 @@
    "evolution": "",
    "detail": ""
   },
+  "RNCP42868": {
+   "intitule": "Expert en cybersécurité",
+   "type": "",
+   "niveau": "Niveau 7",
+   "actif": true,
+   "date_fin": "2029-09-30",
+   "successeurs": [],
+   "formacodes": [
+    "31045",
+    "31038",
+    "42881",
+    "13235",
+    "24231"
+   ],
+   "premiere_vue": "2026-10-06",
+   "dernier_changement": "2026-12-02",
+   "evolution": "AJOUTÉ",
+   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 31038, 31045, 42881, 13235, 24231 → 31045, 31038, 42881, 13235, 24231"
+  },
   "RNCP40897": {
    "intitule": "Expert en cybersécurité",
    "type": "",
@@ -15048,25 +15067,6 @@
    "dernier_changement": "2026-10-06",
    "evolution": "AJOUTÉ",
    "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 31045, 31006, 31067, 31054, 31009 → 31045, 31067, 31009"
-  },
-  "RNCP42868": {
-   "intitule": "Expert en cybersécurité",
-   "type": "",
-   "niveau": "Niveau 7",
-   "actif": true,
-   "date_fin": "2029-09-30",
-   "successeurs": [],
-   "formacodes": [
-    "31045",
-    "31038",
-    "42881",
-    "13235",
-    "24231"
-   ],
-   "premiere_vue": "2026-10-06",
-   "dernier_changement": "2026-12-02",
-   "evolution": "AJOUTÉ",
-   "detail": "Nouvelle fiche dans le périmètre ; Formacodes : 31038, 31045, 42881, 13235, 24231 → 31045, 31038, 42881, 13235, 24231"
   },
   "RNCP41445": {
    "intitule": "Expert en cybersécurité (MS)",
@@ -106453,6 +106453,17 @@
    "supprimes": 0,
    "message": "",
    "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-29_000510.md"
+  },
+  {
+   "date": "2026-12-30T00:05",
+   "statut": "sans_changement",
+   "export": "export-fiches-rncp-v4-1-2026-12-29.zip",
+   "diplomes": 4503,
+   "ajoutes": 0,
+   "modifies": 0,
+   "supprimes": 0,
+   "message": "",
+   "run_url": "https://github.com/anthonyguillaume/referentiel-rncp/blob/main/docs/rapports/2026-12-30_000507.md"
   }
  ]
 }
