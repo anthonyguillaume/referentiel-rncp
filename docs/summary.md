@@ -1,6 +1,6 @@
-# Diplômes RNCP — génération du 01/01/2027 00:05
+# Diplômes RNCP — génération du 02/01/2027 00:05
 
-Export France compétences : export-fiches-rncp-v4-1-2026-12-31.zip  
+Export France compétences : export-fiches-rncp-v4-1-2027-01-01.zip  
 Périmètre : 700 formacode(s)  
 Diplômes dans le fichier : 4503  
 Bilan de cette génération : **0 ajouté(s), 0 modifié(s), 0 supprimé(s)**  
